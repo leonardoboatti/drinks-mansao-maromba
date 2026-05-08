@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Hanken+Grotesk:wght@300;400;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">tailwind.config = {darkMode: "class", theme: {extend: {colors: {outline: "#ac878e", "on-primary-fixed-variant": "#8f003f", "tertiary-container": "#22a642", "tertiary-fixed": "#81fc8c", "secondary-fixed": "#ffd9df", "tertiary-fixed-dim": "#64df73", "surface-container-lowest": "#1a090d", "on-tertiary-fixed": "#002106", "surface-variant": "#442f33", "on-surface-variant": "#e5bcc4", primary: "#ffb1c2", "on-secondary-fixed": "#3f0018", background: "#1f0e12", tertiary: "#64df73", "inverse-surface": "#fcdae0", "on-background": "#fcdae0", "on-error-container": "#ffdad6", error: "#ffb4ab", "surface-bright": "#493338", "on-primary": "#66002b", "secondary-container": "#8f033f", secondary: "#ffb1c2", "on-secondary-container": "#ff96af", surface: "#1f0e12", "surface-tint": "#ffb1c2", "surface-container-high": "#392429", "on-secondary-fixed-variant": "#8f033f", "on-surface": "#fcdae0", "surface-container": "#2d1a1f", "surface-container-highest": "#442f33", "on-tertiary-container": "#00320c", "on-error": "#690005", "on-primary-container": "#590025", "surface-container-low": "#29161b", "surface-dim": "#1f0e12", "primary-container": "#ff4c87", "primary-fixed": "#ffd9df", "primary-fixed-dim": "#ffb1c2", "on-tertiary-fixed-variant": "#00531a", "error-container": "#93000a", "on-primary-fixed": "#3f0018", "inverse-primary": "#bb0055", "secondary-fixed-dim": "#ffb1c2", "on-tertiary": "#00390f", "on-secondary": "#66002b", "outline-variant": "#5c3f45", "inverse-on-surface": "#402b2f"}, borderRadius: {DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px"}, spacing: {xs: "4px", lg: "24px", unit: "4px", md: "16px", xxl: "80px", margin: "24px", gutter: "20px", xl: "40px", sm: "8px"}, fontFamily: {"headline-lg": ["Anton"], "body-md": ["Hanken Grotesk"], "body-lg": ["Hanken Grotesk"], "headline-md": ["Anton"], "label-mono": ["Space Mono"], "display-xl": ["Anton"]}, fontSize: {"headline-lg": ["48px", {lineHeight: "110%", letterSpacing: "0.04em", fontWeight: "400"}], "body-md": ["16px", {lineHeight: "160%", letterSpacing: "0.01em", fontWeight: "400"}], "body-lg": ["18px", {lineHeight: "160%", letterSpacing: "0.01em", fontWeight: "400"}], "headline-md": ["32px", {lineHeight: "110%", letterSpacing: "0.04em", fontWeight: "400"}], "label-mono": ["12px", {lineHeight: "100%", letterSpacing: "0.1em", fontWeight: "700"}], "display-xl": ["80px", {lineHeight: "100%", letterSpacing: "0.02em", fontWeight: "400"}]}}}};</script>
+<style>
+        .cut-corner {
+            clip-path: polygon(0 0, 85% 0, 100% 15%, 100% 100%, 0 100%);
+        }
+        .grain-overlay {
+            position: relative;
+        }
+        .grain-overlay::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            opacity: 0.05;
+            pointer-events: none;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary-fixed selection:text-on-primary-fixed grain-overlay">
+<!-- Top Navigation Bar -->
+<header class="bg-background/80 dark:bg-background/80 backdrop-blur-md border-b border-outline-variant dark:border-outline-variant docked full-width top-0 sticky z-50">
+<nav class="flex justify-between items-center w-full px-margin py-md max-w-7xl mx-auto">
+<a href="index.html"><a href="index.html"><div class="font-headline-md text-headline-md tracking-tighter uppercase text-primary dark:text-primary">GORO DA MANSÃO</div></a></a>
+<div class="hidden md:flex gap-xl">
+<a class="font-label-mono text-label-mono text-primary-fixed border-b-2 border-primary-fixed pb-1" href="colecao.html">SHOP</a>
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary transition-colors" href="sobre.html">STORY</a>
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary transition-colors" href="mixology.html">MIXOLOGY</a>
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary transition-colors" href="vip.html">VIP</a>
+</div>
+<div class="flex items-center gap-md">
+<button onclick="window.location.href='carrinho.html'" onclick="window.location.href='carrinho.html'" class="material-symbols-outlined text-primary hover:bg-surface-variant/20 p-xs transition-all" data-icon="shopping_cart">shopping_cart</button>
+<button onclick="window.location.href='login.html'" onclick="window.location.href='login.html'" class="material-symbols-outlined text-primary hover:bg-surface-variant/20 p-xs transition-all" data-icon="person">person</button>
+</div>
+</nav>
+</header>
+<main class="max-w-7xl mx-auto px-margin">
+<!-- Product Hero Section -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-xl py-xl items-start">
+<!-- Image Gallery -->
+<div class="md:col-span-7 grid grid-cols-2 gap-sm">
+<div class="col-span-2 border border-outline-variant aspect-[4/5] bg-surface relative overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A cinematic, high-contrast studio shot of a matte black supplement bottle with neon green accents, resting on a cold brushed metal surface. The background is a dark, moody gym environment with dramatic rim lighting. The overall aesthetic is aggressive, elite, and ultra-premium, reflecting the maromba fitness subculture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDByhvyxPKR5spYiFzlnC-rCV75e86jp_k3tzhM7NOFuIfn2Kobpkharha6PxgAXP6eW98JbaSAPTESMkSqlXxpjpvNPxz2abAiPXRn2nmL4YG1DGzSsi_FHjl--NGJMTbU_D_40VN9NYcjY-cgY9D7aX5hTwLyIV47W62N_6cKUdoTyU0AhQogUzEJ__1UiInF4GYOU5fDQUtw0thebw17LPWitJKKJc7BUpZi79fTp_a8NYDX-pObkcz-Xgkz2cpuDfqs6Jt5z0k"/>
+<div class="absolute top-md left-md bg-primary-fixed text-on-primary-fixed font-label-mono text-label-mono px-sm py-xs uppercase">Limited Edition</div>
+</div>
+<div class="border border-outline-variant aspect-square bg-surface">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" data-alt="Close-up macro photography of liquid pouring into a crystal heavy-bottom glass, catching the neon green ambient light of a high-end nightlife lounge. Bubbles and high-performance textures of condensation are visible. The mood is powerful and polished, merging the intensity of bodybuilding with luxury entertainment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCJRL2P_26c8z0n7thYhGRa7Na9r0917KY8qszlQqnQJCW3RZb1l1usZJkku-yzeMFfjeIHHzAfGpElQHJMnEvmloOWvY8szITmHtXAxg_f3BmHfccj2wx1p3ICKHORmuIRjX7cQLXy-vNN1g7TboApxAwP3jD1kJeU43DAq1h_gCzLPcbN-easnm56xlbK2f2JYqWGgjQDYx5Onk0d6u_U4Znj_n89BP04AqAjmTvK237htm4mPS0prbtr9w_wnjyrlXyjjmcMJQ"/>
+</div>
+<div class="border border-outline-variant aspect-square bg-surface">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" data-alt="Abstract shot of high-tech carbon fiber gym equipment in a dimly lit warehouse gym. Soft green glow highlights the structural strength and elite performance nature of the environment. The image uses deep blacks and sharp metallic highlights to create a sense of raw power and exclusivity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4P59XZbGQOH-r3dHfSMEraMn6bAVXwVvnL7-o5tCxAe6u6wRDJBOiT7Pt68HcLcq9OULAxNbob860-DpS62cGcAZLAlcYL7L0fuaR1FNGTZafTKvMFi8tZ66EtPqJSKwZfWzzlnn2qMYJ2nSoAqgDrkPNOCVR0O8UPe2KuWzL5I85t9DIegBWgB1SfRshBKP7ZRo0T7kvdnf_-QQvWraJm925yh0Mo1562lv4jd4MRohaWgsmyJSAqOP7Mk83_IF4zHBXhLLOuLo"/>
+</div>
+</div>
+<!-- Product Details Sticky Column -->
+<div class="md:col-span-5 sticky top-[100px] flex flex-col gap-lg">
+<div class="space-y-sm">
+<span class="font-label-mono text-label-mono text-primary-fixed-dim uppercase tracking-widest">Pre-Workout &amp; Lifestyle</span>
+<h1 class="font-headline-lg text-headline-lg uppercase text-primary leading-none">GORO DA MANSÃO<br/>CLASSIC FLAVOR</h1>
+</div>
+<div class="flex items-baseline gap-md">
+<span class="font-headline-md text-headline-md text-primary">$89.00</span>
+<span class="font-body-md text-on-surface-variant line-through">$110.00</span>
+<div class="ml-auto border border-primary-fixed/30 bg-primary-fixed/10 px-sm py-xs rounded-none font-label-mono text-label-mono text-primary-fixed">20% OFF TODAY</div>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                    Designed for the elite who transition from heavy sets to high-profile events. The Classic Flavor provides clean energy with zero jitters, featuring our proprietary damage-reduction complex for sustained performance.
+                </p>
+<!-- Purchase Options -->
+<div class="flex flex-col gap-md mt-md">
+<label class="group flex items-center justify-between p-lg border-2 border-primary-fixed bg-surface-container-high cursor-pointer transition-all">
+<div class="flex items-center gap-md">
+<input checked="" class="w-5 h-5 text-primary-fixed bg-background border-outline-variant focus:ring-0" name="purchase_type" type="radio"/>
+<div>
+<div class="font-label-mono text-label-mono text-primary uppercase">Subscribe &amp; Save</div>
+<div class="font-body-md text-on-surface-variant">Delivered every 30 days. Cancel anytime.</div>
+</div>
+</div>
+<span class="font-headline-md text-headline-md text-primary-fixed">$69.00</span>
+</label>
+<label class="group flex items-center justify-between p-lg border border-outline-variant bg-surface-container-low cursor-pointer hover:bg-surface-container-high transition-all">
+<div class="flex items-center gap-md">
+<input class="w-5 h-5 text-primary-fixed bg-background border-outline-variant focus:ring-0" name="purchase_type" type="radio"/>
+<div>
+<div class="font-label-mono text-label-mono text-on-surface uppercase">One-time Purchase</div>
+</div>
+</div>
+<span class="font-headline-md text-headline-md text-on-surface">$89.00</span>
+</label>
+</div>
+<!-- Action Blocks -->
+<div class="flex flex-col gap-sm">
+<div class="flex items-center gap-sm">
+<div class="flex border border-outline-variant bg-surface-container h-[64px]">
+<button class="w-12 h-full flex items-center justify-center text-primary hover:bg-surface-container-highest">-</button>
+<input class="w-12 h-full bg-transparent border-none text-center font-label-mono text-primary focus:ring-0" type="text" value="1"/>
+<button class="w-12 h-full flex items-center justify-center text-primary hover:bg-surface-container-highest">+</button>
+</div>
+<button class="flex-1 h-[64px] bg-primary-fixed text-on-primary-fixed font-headline-md text-headline-md uppercase hover:bg-primary-fixed-dim transition-all active:scale-[0.98]">
+                            Add to Cart
+                        </button>
+</div>
+</div>
+<!-- Trust Badges -->
+<div class="grid grid-cols-3 gap-md border-t border-outline-variant pt-lg mt-md">
+<div class="text-center">
+<span class="material-symbols-outlined text-primary-fixed text-headline-md mb-xs" data-icon="bolt">bolt</span>
+<div class="font-label-mono text-[10px] text-on-surface-variant uppercase">Instant Kick</div>
+</div>
+<div class="text-center">
+<span class="material-symbols-outlined text-primary-fixed text-headline-md mb-xs" data-icon="health_and_safety">health_and_safety</span>
+<div class="font-label-mono text-[10px] text-on-surface-variant uppercase">Bio-Shield Tech</div>
+</div>
+<div class="text-center">
+<span class="material-symbols-outlined text-primary-fixed text-headline-md mb-xs" data-icon="verified">verified</span>
+<div class="font-label-mono text-[10px] text-on-surface-variant uppercase">Lab Certified</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Detailed Benefits / Bento Grid -->
+<section class="py-xxl">
+<div class="text-center mb-xl">
+<h2 class="font-headline-lg text-headline-lg text-primary uppercase italic">ENGINEERED FOR POWER</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-lg">
+<div class="p-xl border border-outline-variant bg-surface-container relative cut-corner overflow-hidden group">
+<div class="absolute -right-8 -top-8 text-primary/5 font-display-xl text-[120px] pointer-events-none group-hover:text-primary-fixed/10 transition-all">01</div>
+<h3 class="font-headline-md text-headline-md text-primary-fixed mb-md uppercase">Core Ingredients</h3>
+<ul class="space-y-sm font-body-md text-on-surface-variant">
+<li class="flex items-center gap-sm"><span class="w-1.5 h-1.5 bg-primary-fixed"></span> Pure Creatine Monohydrate</li>
+<li class="flex items-center gap-sm"><span class="w-1.5 h-1.5 bg-primary-fixed"></span> Beta-Alanine Matrix</li>
+<li class="flex items-center gap-sm"><span class="w-1.5 h-1.5 bg-primary-fixed"></span> Electrolyte Fusion</li>
+<li class="flex items-center gap-sm"><span class="w-1.5 h-1.5 bg-primary-fixed"></span> Nootropic Focus Blend</li>
+</ul>
+</div>
+<div class="p-xl border border-outline-variant bg-surface-container relative cut-corner overflow-hidden group">
+<div class="absolute -right-8 -top-8 text-primary/5 font-display-xl text-[120px] pointer-events-none group-hover:text-primary-fixed/10 transition-all">02</div>
+<h3 class="font-headline-md text-headline-md text-primary-fixed mb-md uppercase">Damage Reduction</h3>
+<p class="font-body-md text-on-surface-variant leading-relaxed">
+                        Our Bio-Shield technology neutralizes metabolic waste products during high-intensity training, preventing oxidative stress and ensuring your body recovers at a VIP pace. No crash, only performance.
+                    </p>
+</div>
+<div class="p-xl border border-outline-variant bg-surface-container relative cut-corner overflow-hidden group">
+<div class="absolute -right-8 -top-8 text-primary/5 font-display-xl text-[120px] pointer-events-none group-hover:text-primary-fixed/10 transition-all">03</div>
+<h3 class="font-headline-md text-headline-md text-primary-fixed mb-md uppercase">The Ritual</h3>
+<p class="font-body-md text-on-surface-variant leading-relaxed">
+                        Mix one scoop with 250ml of iced water. Consume 20 minutes before training or as a sophisticated base for a performance-enhancing night cocktail.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Upsell Section -->
+<section class="py-xxl border-t border-outline-variant">
+<h2 class="font-headline-md text-headline-md text-primary mb-xl uppercase">Frequently Bought Together</h2>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-md">
+<div class="md:col-span-3 grid grid-cols-1 sm:grid-cols-3 gap-md">
+<!-- Product 1 -->
+<div class="border border-outline-variant bg-surface p-md flex flex-col gap-sm">
+<div class="aspect-square bg-surface-container-high mb-sm relative">
+<img class="w-full h-full object-cover grayscale" data-alt="A premium matte black shaker bottle with a gold embossed logo of 'Goro da Mansão'. It is set against a dark architectural concrete background with warm spot lighting. The aesthetic is extremely clean and high-end, fitting for an elite fitness professional's lifestyle." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLj31x_6WH6HDDOrNdKG2h_wSOa1Vq_oZMiAVaaI4QqtlFuxiQAsA7pLJZ--3Up5YdZy7A-djq2jwxwsP4qpZvuylR-hjqArQj12uos_Bk7O3o_73gHDl4CUqaUSvyQNm-sqjwJAYegVzAnAhoxSngqe7Nj4pBr9XfkaG4NRnzt9ssjNu2qWZ-MThPqpMHIHHbkiM5udBoWGLn3WoJCNLnZbyzKT-SBotlsqzLhUCZsxiAjmCzFy8iovi9Z6GVMC8ejTH5g76bTFA"/>
+</div>
+<span class="font-label-mono text-label-mono text-on-surface-variant uppercase">Accessories</span>
+<h4 class="font-headline-md text-[18px] text-primary uppercase">Mansão Carbon Shaker</h4>
+<span class="font-body-md text-primary-fixed">$29.00</span>
+<label class="flex items-center gap-sm mt-auto">
+<input checked="" class="w-4 h-4 text-primary-fixed bg-background border-outline-variant" type="checkbox"/>
+<span class="font-label-mono text-[10px] text-on-surface uppercase">Add to bundle</span>
+</label>
+</div>
+<!-- Product 2 -->
+<div class="border border-outline-variant bg-surface p-md flex flex-col gap-sm">
+<div class="aspect-square bg-surface-container-high mb-sm relative">
+<img class="w-full h-full object-cover grayscale" data-alt="A detailed shot of white running sneakers on a dark athletic track. The shoes feature reflective neon green elements that pop against the deep black surface. The lighting is sharp and dynamic, emphasizing movement and the intersection of gym culture and high-performance engineering." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbsb1ly11vIi3P9ZjE_s8Xy3Q4799cozy5IOBYqq3VVzk96IMPevAKgW4jt6Nmp0HpQFX4Da873fBjFNUh0o4owcy5TW6NBXli3Cm6pbv_g06o7lA6hZMfmlSVG_cWZvYzM7Hl-ify-YfXk3XxhJYkk17ivVwvkuYkDGhIT37gUfpbcYQBKmPnyvlETiids6vj15uDgHd5y83Tc-o2OlkK-IsLQANU9W0TB269RQke0pOpsdkTDbdiPntCqWNBKLbtHRrLd5TNZik"/>
+</div>
+<span class="font-label-mono text-label-mono text-on-surface-variant uppercase">Apparel</span>
+<h4 class="font-headline-md text-[18px] text-primary uppercase">Performance Grip Socks</h4>
+<span class="font-body-md text-primary-fixed">$15.00</span>
+<label class="flex items-center gap-sm mt-auto">
+<input checked="" class="w-4 h-4 text-primary-fixed bg-background border-outline-variant" type="checkbox"/>
+<span class="font-label-mono text-[10px] text-on-surface uppercase">Add to bundle</span>
+</label>
+</div>
+<!-- Current Product Placeholder -->
+<div class="flex items-center justify-center">
+<span class="material-symbols-outlined text-primary-fixed-dim text-[48px]" data-icon="add">add</span>
+</div>
+</div>
+<!-- Bundle Total Card -->
+<div class="border-2 border-primary-fixed p-lg bg-primary-fixed/5 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md text-headline-md text-primary uppercase mb-md italic">The Elite Bundle</h3>
+<p class="font-body-md text-on-surface-variant mb-xl">Get the full experience with our premium shaker and grip socks.</p>
+</div>
+<div class="space-y-md">
+<div class="flex justify-between items-baseline">
+<span class="font-label-mono text-label-mono text-on-surface uppercase">Total Value</span>
+<span class="font-headline-md text-headline-md text-primary">$133.00</span>
+</div>
+<button class="w-full bg-primary-fixed text-on-primary-fixed font-headline-md text-[18px] py-md uppercase hover:bg-primary-fixed-dim transition-all">Add Bundle to Cart</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Reviews Section -->
+<section class="py-xxl border-t border-outline-variant">
+<div class="flex flex-col md:flex-row justify-between items-end mb-xl gap-md">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-primary uppercase">VIP Feedback</h2>
+<div class="flex items-center gap-sm mt-sm">
+<div class="flex text-primary-fixed">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-label-mono text-label-mono text-on-surface uppercase">4.9 / 5.0 (2,450 Reviews)</span>
+</div>
+</div>
+<button class="border-2 border-primary text-primary font-headline-md text-[18px] px-xl py-md uppercase hover:bg-primary hover:text-background transition-all">Write Review</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-xl">
+<!-- Review 1 -->
+<div class="space-y-md p-lg bg-surface-container-low border border-outline-variant">
+<div class="flex justify-between items-start">
+<div>
+<div class="font-headline-md text-[20px] text-primary uppercase">Bruno "Monster" S.</div>
+<div class="font-label-mono text-[10px] text-primary-fixed uppercase">Verified Athlete</div>
+</div>
+<span class="font-label-mono text-[10px] text-on-surface-variant">2 DAYS AGO</span>
+</div>
+<p class="font-body-md text-on-surface-variant italic leading-relaxed">
+                        "The energy is different. Most pre-workouts make me feel like I'm having a panic attack, but Goro is clean. It’s the only thing I drink before my leg days and my VIP table nights. High-end stuff."
+                    </p>
+<div class="grid grid-cols-3 gap-sm mt-md">
+<img class="aspect-square object-cover grayscale" data-alt="A gritty, black and white photograph of a muscular athlete in a dark garage gym, holding a matte black container of Goro da Mansão. The lighting is harsh and dramatic, casting deep shadows that emphasize muscle definition and the raw, physical power of the fitness lifestyle." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkXjJQl6tv3mvKr2-YMu0beYZeudJ5u7ptsSooKJvYcAHhLBiT8__8iIaINYaowvaCqiOL_6LMlc9l2YnRgEaVe7UmQUntdLeZ4ilUmm85DMw4SD0uBUXG53LfbGsjAZSQrSvzGW6wmJOZO7ZkYomYNEifap0LkHFTnpEo0_5IknLAsYJcFzKTnWv0unemEv6OVdYyJiAbIh0DcXhcDbvig5OOqyEg0a8hodgljXsam4QMWwMxi67pFUcDni4iA46pFqWLu-YC_eQ"/>
+<img class="aspect-square object-cover grayscale" data-alt="Intense close-up of heavy dumbbells resting on a rubber gym floor in a dark, elite workout facility. The atmosphere is thick with focus and intensity, illuminated by a single overhead spotlight that creates high-contrast highlights on the steel weights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAsfGxuRPQwaYNwcmWCTbpGUpECHF4KNd4iC1e5qOoIPNahTkM-DNsqMXQQvsH3maIePbxLVZW8bQBC94pLzk_G2wrtqExplrc3paE9X1mH_hu32sb4q_eo4g8qmeqpxDWmlTL1hwWD9bWyEYauA_Jduj5r3hi8ehP4A5g5SDLTJI31DU7E3RLz2X4JyNAg1lTag6XHtDzAebk6tJIQsbsSK3ipBvKIAmfTXiAcy9OG0d0LMZmotSbCuJQ_tQP99AggrXxSoCbAr7o"/>
+</div>
+</div>
+<!-- Review 2 -->
+<div class="space-y-md p-lg bg-surface-container-low border border-outline-variant">
+<div class="flex justify-between items-start">
+<div>
+<div class="font-headline-md text-[20px] text-primary uppercase">Isabella M.</div>
+<div class="font-label-mono text-[10px] text-primary-fixed uppercase">VIP Member</div>
+</div>
+<span class="font-label-mono text-[10px] text-on-surface-variant">1 WEEK AGO</span>
+</div>
+<p class="font-body-md text-on-surface-variant italic leading-relaxed">
+                        "The damage reduction complex actually works. I don't feel depleted the next day. Also, the taste is incredible – actually tastes like a premium cocktail, not a lab experiment."
+                    </p>
+<div class="grid grid-cols-3 gap-sm mt-md">
+<img class="aspect-square object-cover grayscale" data-alt="A sophisticated shot of a woman in high-end fitness apparel, sitting in a luxury gym lounge. She is holding a glass of the neon-green pre-workout drink. The lighting is soft and warm, contrasting with the dark, polished materials of the modern, elite fitness space." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAVfVluCD1S5X9TBmCgsgjn-jDgZvi-vSX5raB57jJfOGW-CjB5xVxWm9JUUuOYT09mYub4-XiR-NgAPE7XLgQ5uiJQ4ANGbbAsB9W9_egXzeoPYL7Gwz6JX_qUW-zeR88h_ib8UuvpcZRR949uc54uHy3SIhjFMeb_286T0XAVyc8pbcakI9oz-Moazd9CLCsngX3teFD0XBK-z4N17qtHkymLwiybWZW-FF7EFkuqydR3t6duWZrThgN0dd1ePTB7bdGBEpugcg"/>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-background border-t-4 border-primary-fixed mt-xxl">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-xl px-margin py-xxl max-w-7xl mx-auto">
+<div class="md:col-span-1">
+<div class="font-headline-lg text-headline-lg text-primary uppercase italic leading-none mb-md">GORO DA MANSÃO</div>
+<p class="font-body-md text-on-surface-variant">The intersection of elite performance and high-end lifestyle. For those who demand power and prestige.</p>
+</div>
+<div>
+<h5 class="font-label-mono text-label-mono text-primary uppercase mb-lg">Navigation</h5>
+<ul class="flex flex-col gap-sm font-label-mono text-label-mono uppercase">
+<li><a class="text-on-surface-variant hover:text-primary-fixed transition-colors" href="colecao.html">Shop</a></li>
+<li><a class="text-on-surface-variant hover:text-primary-fixed transition-colors" href="sobre.html">Story</a></li>
+<li><a class="text-on-surface-variant hover:text-primary-fixed transition-colors" href="mixology.html">Mixology</a></li>
+<li><a class="text-on-surface-variant hover:text-primary-fixed transition-colors" href="vip.html">VIP Lounge</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-label-mono text-label-mono text-primary uppercase mb-lg">Support</h5>
+<ul class="flex flex-col gap-sm font-label-mono text-label-mono uppercase">
+<li><a class="text-on-surface-variant hover:text-primary-fixed transition-colors" href="faq.html">FAQ</a></li>
+<li><a class="text-on-surface-variant hover:text-primary-fixed transition-colors" href="terms.html">TERMS</a></li>
+<li><a class="text-on-surface-variant hover:text-primary-fixed transition-colors" href="shipping.html">SHIPPING</a></li>
+<li><a class="text-on-surface-variant hover:text-primary-fixed transition-colors" href="contato.html">CONTACT</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-label-mono text-label-mono text-primary uppercase mb-lg">Subscribe</h5>
+<div class="flex border-b-2 border-outline-variant focus-within:border-primary-fixed transition-all pb-xs">
+<input class="bg-transparent border-none w-full text-primary font-headline-md text-[18px] uppercase placeholder:text-on-surface-variant/30 focus:ring-0" placeholder="JOIN THE ELITE" type="email"/>
+<button class="material-symbols-outlined text-primary-fixed" data-icon="arrow_forward">arrow_forward</button>
+</div>
+<p class="font-label-mono text-[10px] text-on-surface-variant mt-sm">Unlock exclusive access and drops.</p>
+</div>
+</div>
+<div class="px-margin py-lg border-t border-outline-variant max-w-7xl mx-auto flex justify-between items-center">
+<span class="font-label-mono text-label-mono text-on-surface-variant uppercase">© 2024 GORO DA MANSÃO. FOR THE ELITE ONLY.</span>
+<div class="flex gap-md">
+<span class="material-symbols-outlined text-on-surface-variant hover:text-primary cursor-pointer transition-colors" data-icon="public">public</span>
+<span class="material-symbols-outlined text-on-surface-variant hover:text-primary cursor-pointer transition-colors" data-icon="share">share</span>
+</div>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Mixology Elite - Goro da Mansão</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Hanken+Grotesk:wght@400;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface": "#1f0e12",
+                    "secondary": "#ffb1c2",
+                    "on-primary-fixed": "#3f0018",
+                    "surface-container-high": "#392429",
+                    "inverse-surface": "#fcdae0",
+                    "on-surface": "#fcdae0",
+                    "surface-tint": "#ffb1c2",
+                    "on-primary-fixed-variant": "#8f003f",
+                    "error": "#ffb4ab",
+                    "surface-container-low": "#29161b",
+                    "primary-container": "#ff4c87",
+                    "inverse-primary": "#bb0055",
+                    "on-error": "#690005",
+                    "surface-dim": "#1f0e12",
+                    "on-tertiary-fixed-variant": "#00531a",
+                    "tertiary-fixed-dim": "#64df73",
+                    "surface-container-lowest": "#1a090d",
+                    "inverse-on-surface": "#402b2f",
+                    "surface-bright": "#493338",
+                    "on-tertiary": "#00390f",
+                    "secondary-container": "#8f033f",
+                    "on-secondary": "#66002b",
+                    "on-primary": "#66002b",
+                    "on-background": "#fcdae0",
+                    "background": "#1f0e12",
+                    "outline-variant": "#5c3f45",
+                    "on-secondary-fixed": "#3f0018",
+                    "on-secondary-fixed-variant": "#8f033f",
+                    "primary-fixed-dim": "#ffb1c2",
+                    "error-container": "#93000a",
+                    "tertiary-fixed": "#81fc8c",
+                    "on-tertiary-fixed": "#002106",
+                    "on-surface-variant": "#e5bcc4",
+                    "surface-variant": "#442f33",
+                    "primary-fixed": "#ffd9df",
+                    "on-tertiary-container": "#00320c",
+                    "surface-container-highest": "#442f33",
+                    "surface-container": "#2d1a1f",
+                    "secondary-fixed-dim": "#ffb1c2",
+                    "on-error-container": "#ffdad6",
+                    "tertiary": "#64df73",
+                    "tertiary-container": "#22a642",
+                    "outline": "#ac878e",
+                    "primary": "#ffb1c2",
+                    "on-primary-container": "#590025",
+                    "secondary-fixed": "#ffd9df",
+                    "on-secondary-container": "#ff96af"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "md": "16px",
+                    "xs": "4px",
+                    "unit": "4px",
+                    "sm": "8px",
+                    "xl": "40px",
+                    "margin": "24px",
+                    "xxl": "80px",
+                    "lg": "24px",
+                    "gutter": "20px"
+            },
+            "fontFamily": {
+                    "headline-lg": ["Anton"],
+                    "body-md": ["Hanken Grotesk"],
+                    "headline-md": ["Anton"],
+                    "label-mono": ["Space Mono"],
+                    "display-xl": ["Anton"],
+                    "body-lg": ["Hanken Grotesk"]
+            },
+            "fontSize": {
+                    "headline-lg": ["48px", {"lineHeight": "110%", "letterSpacing": "0.04em", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "160%", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "110%", "letterSpacing": "0.04em", "fontWeight": "400"}],
+                    "label-mono": ["12px", {"lineHeight": "100%", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                    "display-xl": ["80px", {"lineHeight": "100%", "letterSpacing": "0.02em", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "160%", "letterSpacing": "0.01em", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #1f0e12;
+            color: #fcdae0;
+            font-family: 'Hanken Grotesk', sans-serif;
+            background-image: radial-gradient(circle at 50% 50%, rgba(255, 177, 194, 0.05) 0%, transparent 80%);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .cut-corner {
+            clip-path: polygon(0 0, calc(100% - 20px) 0, 100% 20px, 100% 100%, 0 100%);
+        }
+        .glass-panel {
+            background: rgba(139, 112, 117, 0.1);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(139, 112, 117, 0.3);
+        }
+        .noise-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            opacity: 0.05;
+            z-index: 9999;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="min-h-screen pb-32">
+<div class="noise-overlay"></div>
+<!-- TopAppBar -->
+<header class="w-full sticky top-0 z-50 border-b-2 border-outline-variant/30 shadow-[0_0_20px_rgba(255,177,194,0.1)] flex justify-between items-center px-margin h-20 w-full bg-surface/95 backdrop-blur-md">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary cursor-pointer active:scale-95 transition-transform" data-icon="menu">menu</span>
+<h1 class="font-headline-lg text-headline-lg text-primary dark:text-primary tracking-widest">GORO DA MANSÃO</h1>
+</div>
+<div class="flex items-center gap-6">
+<nav class="hidden md:flex gap-8">
+<a class="font-label-mono text-label-mono uppercase text-on-surface-variant hover:text-primary transition-colors duration-300" href="colecao.html">SHOP</a>
+<a class="font-label-mono text-label-mono uppercase text-primary transition-colors duration-300" href="mixology.html">MIXOLOGY</a>
+<a class="font-label-mono text-label-mono uppercase text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">VAULT</a>
+</nav>
+<span class="material-symbols-outlined text-primary cursor-pointer active:scale-95 transition-transform" data-icon="shopping_cart">shopping_cart</span>
+</div>
+</header>
+<main class="max-w-[1200px] mx-auto px-margin pt-12 md:pt-20">
+<!-- Hero Section -->
+<section class="mb-xxl relative overflow-hidden rounded-xl border border-outline-variant/20">
+<div class="absolute inset-0 bg-gradient-to-r from-surface via-surface/80 to-transparent z-10"></div>
+<img class="absolute inset-0 w-full h-full object-cover opacity-60" data-alt="A cinematic, low-angle shot of a premium cocktail being poured in a dark, high-end industrial lounge. The lighting is dominated by aggressive magenta and neon green highlights reflecting off brushed metal surfaces and glassware. Dark shadows and high contrast create a luxurious, intense atmosphere consistent with elite performance and nightlife. Carbon fiber textures are visible in the background architectural elements." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWKVQf_hnjhDdIIAVfU8JeTpfskUtwWmUJUREermOzmLlvWKNqZDle-MVZWs_KWMZYb2WdIvdaeD3k4kIxbxjk2GcOSi3v_ccHRT8Re0ZgAmzmoOcptTRBcfQGW2Ur5oi4WqMtnrx60sAkPN-FHrHrjguKMPkkYZROm0frBk96utByOW54EZ78yYZepAfD0kRQbc709f1eUwWAj93A4rw1OR_hIfXFFITS_h9ziPHNsBf3pVduxWm65Z4HnNyqgyYtXHPNYt7MUhU"/>
+<div class="relative z-20 py-xxl px-lg md:px-xl max-w-2xl">
+<span class="font-label-mono text-label-mono text-tertiary mb-md block">EXCLUSIVE RECIPES</span>
+<h2 class="font-display-xl text-display-xl text-on-surface uppercase mb-md leading-none">MIXOLOGY ELITE</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-xl">Maximize your performance social with our signature high-octane, caffeine-free cocktail recipes.</p>
+<div class="flex gap-4">
+<button class="bg-primary text-on-primary-fixed font-headline-md text-[20px] uppercase px-xl py-md active:scale-95 transition-transform">EXPLORE ALL</button>
+</div>
+</div>
+</section>
+<!-- Category Filters -->
+<section class="mb-xl flex flex-wrap gap-4 items-center justify-center md:justify-start">
+<button class="font-label-mono text-label-mono border-2 border-primary text-primary px-lg py-sm bg-primary/10 tracking-widest uppercase">ALL RECIPES</button>
+<button class="font-label-mono text-label-mono border-2 border-outline-variant/30 text-on-surface-variant px-lg py-sm hover:border-primary hover:text-primary transition-all tracking-widest uppercase">Energy Boost</button>
+<button class="font-label-mono text-label-mono border-2 border-outline-variant/30 text-on-surface-variant px-lg py-sm hover:border-primary hover:text-primary transition-all tracking-widest uppercase">Night Out</button>
+<button class="font-label-mono text-label-mono border-2 border-outline-variant/30 text-on-surface-variant px-lg py-sm hover:border-primary hover:text-primary transition-all tracking-widest uppercase">Post-Session</button>
+</section>
+<!-- Recipe Grid -->
+<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Card 1: Neon Surge -->
+<div class="glass-panel cut-corner flex flex-col group cursor-pointer">
+<div class="h-64 overflow-hidden relative">
+<div class="absolute top-4 left-4 z-10">
+<span class="font-label-mono text-label-mono bg-tertiary-container text-on-tertiary-container px-sm py-xs border border-tertiary/50">ENERGY BOOST</span>
+</div>
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A vibrant neon cocktail in a crystal tumbler, featuring an electric green liquid that glows intensely against a pitch-black background. Sharp lighting highlights the condensation on the glass and the fine texture of a lime zest garnish. The scene is futuristic and aggressive, using high-performance lighting styles found in high-tech gyms and premium nightlife venues." src="https://lh3.googleusercontent.com/aida-public/AB6AXuABV33tbwo3kpWWDiEi5rSxyb4II3kY52a-Z5_RF48lV1vBgfF3iWvetclmO4qgIh6H1DISqlW_spqY-Jz7hkFsfcMe5PwkksLEUoDywBuVSZkB2VFpCWjCzK7E7VciVxS5cA82hkzBDQGgbwSpgnx7_RNSe23UGyQnd7ulaHssTBE8DIUN8p54h65wtnE_g-Ywa98B2wR3t235N1v8Ycxlo3_JjSsNlH2E6KdQ1M1cn4CIvQpkijutJEkzvhhNctHCT8S4smzS6xQ"/>
+</div>
+<div class="p-lg flex flex-col flex-grow">
+<div class="flex justify-between items-start mb-sm">
+<h3 class="font-headline-md text-headline-md text-primary uppercase">NEON SURGE</h3>
+<span class="font-label-mono text-label-mono text-on-surface-variant">3 MINS</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-lg italic">"Pre-party fuel with a heavy dose of intensity."</p>
+<div class="mt-auto flex justify-between items-center">
+<span class="font-label-mono text-[10px] text-tertiary border border-tertiary/30 px-sm py-1 rounded">BASE: GORO ORIGINAL</span>
+<span class="material-symbols-outlined text-primary" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+</div>
+<!-- Card 2: Midnight Pump -->
+<div class="glass-panel cut-corner flex flex-col group cursor-pointer">
+<div class="h-64 overflow-hidden relative">
+<div class="absolute top-4 left-4 z-10">
+<span class="font-label-mono text-label-mono bg-secondary-container text-on-secondary-container px-sm py-xs border border-secondary/50">NIGHT OUT</span>
+</div>
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A deep crimson drink served in a wide rocks glass with a single oversized clear ice cube. The lighting is moody and elite, with magenta rim lights casting shadows of heavy textures. The background suggests a VIP lounge with industrial brushed metal accents. The overall aesthetic is dark, raw, and meticulously polished, reflecting a high-end club vibe." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMY94snOXbAhv0Xj_1JeLMIL-FvOH64eHE9OOvnfDHfIgks9awwjSoz5gVqouhopycMM2rVZLm17uETUX1fEhyVQFq6FiLVFJPgy4YRPI-sgB5L4e64vh-ZyNFcvPL9YXUeo07JjHP3aMGWXjl-BQPYXlVpWJVgGsuazTrBpiBIPEF6HBd8LTtnVuuPnz0DB11k_T1hC-JW4DT1A9nVQTgoZD_6Js32RQ5RxJS1vfRrusLnA-MHcCMvB4SZpLI4pdQsM1fmaDMAOg"/>
+</div>
+<div class="p-lg flex flex-col flex-grow">
+<div class="flex justify-between items-start mb-sm">
+<h3 class="font-headline-md text-headline-md text-primary uppercase">MIDNIGHT PUMP</h3>
+<span class="font-label-mono text-label-mono text-on-surface-variant">5 MINS</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-lg italic">"The ultimate nightcap for the elite performer."</p>
+<div class="mt-auto flex justify-between items-center">
+<span class="font-label-mono text-[10px] text-tertiary border border-tertiary/30 px-sm py-1 rounded">BASE: GORO BLACK</span>
+<span class="material-symbols-outlined text-primary" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+</div>
+<!-- Card 3: Iron Martini -->
+<div class="glass-panel cut-corner flex flex-col group cursor-pointer">
+<div class="h-64 overflow-hidden relative">
+<div class="absolute top-4 left-4 z-10">
+<span class="font-label-mono text-label-mono bg-surface-container-high text-on-surface px-sm py-xs border border-outline-variant/50">POST-SESSION</span>
+</div>
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A sophisticated martini glass holding a clear, chilled liquid with silver-toned reflections. The scene is hyper-sharp, focusing on the machined aesthetic of the glass stem against a dark carbon-fiber surface. Neon magenta highlights trace the rim of the glass. The mood is powerful and intentional, combining high-performance aesthetics with luxury mixology." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD25XdBkU0TwNXE7SAt3yTc7KMReGXmozQ-BhvaraHuFblnaLCuYRBWHXKZGsmaDu7JOROqMOvXkRqe0f1zabwlojJztvigPfGX2NhEzcQ0cXfpD_TniOD-ylH1XJeN6HbVHNAsrEPKppBff0YzkCEiAXtxHvm6mIwx6Zyr2oe9DMVOQL8xVsBGvBMbvXc4KXLO6Ey9osakwUQZpUmRhxzArZtt5JeXaEtEhE5qr1LnCvYm8KwnKlMmyuLQ-F43J1twGMMJCJCiATU"/>
+</div>
+<div class="p-lg flex flex-col flex-grow">
+<div class="flex justify-between items-start mb-sm">
+<h3 class="font-headline-md text-headline-md text-primary uppercase">IRON MARTINI</h3>
+<span class="font-label-mono text-label-mono text-on-surface-variant">4 MINS</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-lg italic">"Sharp, cold, and calculated recovery drink."</p>
+<div class="mt-auto flex justify-between items-center">
+<span class="font-label-mono text-[10px] text-tertiary border border-tertiary/30 px-sm py-1 rounded">BASE: GORO PURE</span>
+<span class="material-symbols-outlined text-primary" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+</div>
+<!-- Card 4: Circuit Sour -->
+<div class="glass-panel cut-corner flex flex-col group cursor-pointer">
+<div class="h-64 overflow-hidden relative">
+<div class="absolute top-4 left-4 z-10">
+<span class="font-label-mono text-label-mono bg-tertiary-container text-on-tertiary-container px-sm py-xs border border-tertiary/50">ENERGY BOOST</span>
+</div>
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A frothy, citrus-based cocktail with a thick foam top, garnished with a single neon green cherry. The glass is backlit by a intense magenta glow that permeates through the drink. The background is a blurred dark gym with polished weights visible. High contrast and vibrant pink and green color palette emphasize the street luxury and performance theme." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBODeaq2zfDy1t-1NE-58gAfCOdbVfJq8wKHN_Att3R54_AMyNWN-3ti8PjH_ec3wJOIyQUg6d1BTQwkFidc7-9JlGGU3NMJ_YXz3X_KxEt7fLSOqJC1gPRZuT8iyajrbnBJ0hAfUbvAKcAJMzkBiwh5d0sd95--Q5X-e4mrZrSpLidDxeAXlx103ukAt1y3mMOOBPvr7vwzgZ8UZZaLiAyVZ0l1sdvpE7Z8_cZA8tJWy7Vec3KciuKdXWIYZGnIejc1SX9dN2JzNo"/>
+</div>
+<div class="p-lg flex flex-col flex-grow">
+<div class="flex justify-between items-start mb-sm">
+<h3 class="font-headline-md text-headline-md text-primary uppercase">CIRCUIT SOUR</h3>
+<span class="font-label-mono text-label-mono text-on-surface-variant">3 MINS</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-lg italic">"A high-octane twist on a classic sour."</p>
+<div class="mt-auto flex justify-between items-center">
+<span class="font-label-mono text-[10px] text-tertiary border border-tertiary/30 px-sm py-1 rounded">BASE: GORO ORIGINAL</span>
+<span class="material-symbols-outlined text-primary" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+</div>
+<!-- Card 5: Carbon Mule -->
+<div class="glass-panel cut-corner flex flex-col group cursor-pointer">
+<div class="h-64 overflow-hidden relative">
+<div class="absolute top-4 left-4 z-10">
+<span class="font-label-mono text-label-mono bg-secondary-container text-on-secondary-container px-sm py-xs border border-secondary/50">NIGHT OUT</span>
+</div>
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A cocktail served in a dark, brushed metal copper mug with a matte black finish. Frost covers the exterior, and a sprig of fresh mint is illuminated by a sharp neon pink light. The setting is dark and mysterious, highlighting the metallic texture and the vibrant green of the garnish. The mood is unapologetically aggressive and premium." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAAIqZ14MSM1sLlGSB2YyJxwmpQnyqwLpYi3_q4QGBNm-UigW8ai_kSvaDPBldkgC6GPGRUAvSg5k24HTzh3lSZCCUvW7suqAgtyBq1_N4tqBr6_08FC6xxQEksIZde9dtbPzCOJGGm8s-sxsprolWoATKffbz0DKNnF25zbfr9D1j5MfqTkryk8kUnM-qnwtYQ-0s1Q4wlct9xeTDjLpUTJ1ezMHUmLox-VQFWAkKVlZqY9mlQ4-j7j_TTUDjHY9qz7_lZNL_4zk"/>
+</div>
+<div class="p-lg flex flex-col flex-grow">
+<div class="flex justify-between items-start mb-sm">
+<h3 class="font-headline-md text-headline-md text-primary uppercase">CARBON MULE</h3>
+<span class="font-label-mono text-label-mono text-on-surface-variant">4 MINS</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-lg italic">"Cold, sharp, and hits like a heavy set."</p>
+<div class="mt-auto flex justify-between items-center">
+<span class="font-label-mono text-[10px] text-tertiary border border-tertiary/30 px-sm py-1 rounded">BASE: GORO BLACK</span>
+<span class="material-symbols-outlined text-primary" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+</div>
+<!-- Card 6: Velvet Rep -->
+<div class="glass-panel cut-corner flex flex-col group cursor-pointer">
+<div class="h-64 overflow-hidden relative">
+<div class="absolute top-4 left-4 z-10">
+<span class="font-label-mono text-label-mono bg-surface-container-high text-on-surface px-sm py-xs border border-outline-variant/50">POST-SESSION</span>
+</div>
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A sleek, purple-hued cocktail in a minimalist coupe glass. The lighting is low-key with intense magenta accents defining the contours of the glassware. Wisps of dry ice smoke curl around the base of the glass, creating a high-performance theatrical effect. The overall style is sophisticated, dark, and elite, using a palette of deep pinks and blacks." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD839WAWp_rbVzPv_hYGmCM_IqKtnwNRdloAJweSbCkp-vXctzlhuiYxbIwaVUddbK8ttxfIvMC4BZrTYFDpS6VyhoFPI_fGxJIQ07AhEfecNygnMyyGyJE8G2i7CvNjmoMgc7-8YaGokBh3KGiNOCPVE2jh0_0ZQs3FtNm14WIAUYjKiYS1gnT6-bMOwL8LGJtR5lz5HBatjxWcabQxjQXuwHpSTiWlgUTtKOsif36lSkRHdzwoehXx7nnsK6GqW8oGgGVClrTiA8"/>
+</div>
+<div class="p-lg flex flex-col flex-grow">
+<div class="flex justify-between items-start mb-sm">
+<h3 class="font-headline-md text-headline-md text-primary uppercase">VELVET REP</h3>
+<span class="font-label-mono text-label-mono text-on-surface-variant">6 MINS</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-lg italic">"Smooth finish for the ultimate post-grind flex."</p>
+<div class="mt-auto flex justify-between items-center">
+<span class="font-label-mono text-[10px] text-tertiary border border-tertiary/30 px-sm py-1 rounded">BASE: GORO PURE</span>
+<span class="material-symbols-outlined text-primary" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter / Join CTA -->
+<section class="mt-xxl mb-xxl p-xl glass-panel flex flex-col md:flex-row justify-between items-center gap-xl border-2 border-primary/20">
+<div class="text-center md:text-left">
+<h2 class="font-headline-md text-headline-md text-primary uppercase mb-xs">NEVER MISS A MIX</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Subscribe to get secret recipes directly from the Mansão vault.</p>
+</div>
+<div class="flex w-full md:w-auto gap-4">
+<input class="bg-surface-container-lowest border-0 border-b-2 border-outline-variant focus:ring-0 focus:border-primary text-on-surface w-full md:w-64" placeholder="EMAIL ADDRESS" type="email"/>
+<button class="bg-primary text-on-primary-fixed font-headline-md text-[18px] uppercase px-lg py-sm active:scale-95 transition-transform whitespace-nowrap">JOIN VAULT</button>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 h-20 border-t-2 border-outline-variant/30 flex justify-around items-center px-4 w-full bg-surface-container-highest/90 backdrop-blur-lg md:hidden">
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-variant/50 transition-all active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+<span class="font-label-mono text-label-mono uppercase mt-1">SHOP</span>
+</a>
+<a class="flex flex-col items-center justify-center text-primary bg-primary/10 rounded-xl py-1 px-4 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="local_bar">local_bar</span>
+<span class="font-label-mono text-label-mono uppercase mt-1">MIXOLOGY</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-variant/50 transition-all active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="lock">lock</span>
+<span class="font-label-mono text-label-mono uppercase mt-1">VAULT</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-variant/50 transition-all active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-label-mono text-label-mono uppercase mt-1">PROFILE</span>
+</a>
+</nav>
+</body></html>

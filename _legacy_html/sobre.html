@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>GORO DA MANSÃO | THE STORY</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Hanken+Grotesk:wght@400;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">tailwind.config = {darkMode: "class", theme: {extend: {colors: {outline: "#ac878e", "on-primary-fixed-variant": "#8f003f", "tertiary-container": "#22a642", "tertiary-fixed": "#81fc8c", "secondary-fixed": "#ffd9df", "tertiary-fixed-dim": "#64df73", "surface-container-lowest": "#1a090d", "on-tertiary-fixed": "#002106", "surface-variant": "#442f33", "on-surface-variant": "#e5bcc4", primary: "#ffb1c2", "on-secondary-fixed": "#3f0018", background: "#1f0e12", tertiary: "#64df73", "inverse-surface": "#fcdae0", "on-background": "#fcdae0", "on-error-container": "#ffdad6", error: "#ffb4ab", "surface-bright": "#493338", "on-primary": "#66002b", "secondary-container": "#8f033f", secondary: "#ffb1c2", "on-secondary-container": "#ff96af", surface: "#1f0e12", "surface-tint": "#ffb1c2", "surface-container-high": "#392429", "on-secondary-fixed-variant": "#8f033f", "on-surface": "#fcdae0", "surface-container": "#2d1a1f", "surface-container-highest": "#442f33", "on-tertiary-container": "#00320c", "on-error": "#690005", "on-primary-container": "#590025", "surface-container-low": "#29161b", "surface-dim": "#1f0e12", "primary-container": "#ff4c87", "primary-fixed": "#ffd9df", "primary-fixed-dim": "#ffb1c2", "on-tertiary-fixed-variant": "#00531a", "error-container": "#93000a", "on-primary-fixed": "#3f0018", "inverse-primary": "#bb0055", "secondary-fixed-dim": "#ffb1c2", "on-tertiary": "#00390f", "on-secondary": "#66002b", "outline-variant": "#5c3f45", "inverse-on-surface": "#402b2f"}, borderRadius: {DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px"}, spacing: {xs: "4px", lg: "24px", unit: "4px", md: "16px", xxl: "80px", margin: "24px", gutter: "20px", xl: "40px", sm: "8px"}, fontFamily: {"headline-lg": ["Anton"], "body-md": ["Hanken Grotesk"], "body-lg": ["Hanken Grotesk"], "headline-md": ["Anton"], "label-mono": ["Space Mono"], "display-xl": ["Anton"]}, fontSize: {"headline-lg": ["48px", {lineHeight: "110%", letterSpacing: "0.04em", fontWeight: "400"}], "body-md": ["16px", {lineHeight: "160%", letterSpacing: "0.01em", fontWeight: "400"}], "body-lg": ["18px", {lineHeight: "160%", letterSpacing: "0.01em", fontWeight: "400"}], "headline-md": ["32px", {lineHeight: "110%", letterSpacing: "0.04em", fontWeight: "400"}], "label-mono": ["12px", {lineHeight: "100%", letterSpacing: "0.1em", fontWeight: "700"}], "display-xl": ["80px", {lineHeight: "100%", letterSpacing: "0.02em", fontWeight: "400"}]}}}};</script>
+<style>
+        .noise-overlay {
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            opacity: 0.05;
+        }
+        .cut-corner {
+            clip-path: polygon(0 0, calc(100% - 20px) 0, 100% 20px, 100% 100%, 0 100%);
+        }
+        .neon-glow {
+            text-shadow: 0 0 10px rgba(195, 244, 0, 0.5);
+        }
+        .brushed-metal {
+            background: linear-gradient(135deg, #1a1a1a 0%, #262626 50%, #1a1a1a 100%);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+<div class="fixed inset-0 pointer-events-none noise-overlay z-[9999]"></div>
+<!-- TopNavBar -->
+<nav class="bg-background/80 dark:bg-background/80 backdrop-blur-md text-primary dark:text-primary docked full-width top-0 sticky z-50 border-b border-outline-variant dark:border-outline-variant flat no shadows">
+<div class="flex justify-between items-center w-full px-margin py-md max-w-7xl mx-auto">
+<a href="index.html"><a href="index.html"><div class="font-headline-md text-headline-md tracking-tighter uppercase text-primary dark:text-primary">GORO DA MANSÃO</div></a></a>
+<div class="hidden md:flex items-center gap-xl">
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary transition-colors" href="colecao.html">SHOP</a>
+<a class="font-label-mono text-label-mono text-primary-fixed border-b-2 border-primary-fixed pb-1" href="sobre.html">STORY</a>
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary transition-colors" href="mixology.html">MIXOLOGY</a>
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary transition-colors" href="vip.html">VIP</a>
+</div>
+<div class="flex items-center gap-md">
+<button onclick="window.location.href='carrinho.html'" onclick="window.location.href='carrinho.html'" class="material-symbols-outlined text-primary hover:bg-surface-variant/20 transition-all duration-300 p-xs" data-icon="shopping_cart">shopping_cart</button>
+<button onclick="window.location.href='login.html'" onclick="window.location.href='login.html'" class="material-symbols-outlined text-primary hover:bg-surface-variant/20 transition-all duration-300 p-xs" data-icon="person">person</button>
+</div>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative h-screen flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-50 grayscale hover:grayscale-0 transition-all duration-1000" data-alt="A gritty, cinematic high-contrast photograph of a luxury industrial gym warehouse at night. The space is illuminated by sharp neon green lights and deep shadows, reflecting off brushed metal equipment. In the center, a powerful figure stands silhouetted, representing the elite maromba lifestyle. The overall mood is aggressive, premium, and intensely focused, aligning with a high-end supplement brand aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAS0em3WXr8AdUJZm77NuFSx92jPiHxQlSgOWGfYAnV61quUTBO2vIHnkP5BIdTwB_ilYm_-qlF9eQJiY4YUlloNkVY_dACzV8dsvbhymjmTGS7iLKQLpqTNpeekw_MkV4NsVPFpqoBEa7RRPn98eBT4hi5d2Qbt734rcG0Q_LelNfJaj32yTqEZTqnC2XqYNVHGQd-HJStCyUEqlmzUGahqVRs6BJc_XpT9Ba8e9s2wMH2yYYcjqQ3ox9aQmFGfWBIrOsridGjWB4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-background/50"></div>
+</div>
+<div class="relative z-10 text-center px-margin max-w-5xl">
+<span class="font-label-mono text-label-mono text-primary-fixed uppercase tracking-[0.3em] block mb-md">THE VISIONARY JOURNEY</span>
+<h1 class="font-display-xl text-display-xl uppercase leading-none mb-xl neon-glow">
+                    FOR THE <span class="text-primary-fixed">ELITE</span> ONLY.
+                </h1>
+<p class="font-body-lg text-body-lg max-w-2xl mx-auto text-on-surface-variant">
+                    Born in the sweat-soaked concrete of Mansão Maromba, Goro is the bridge between peak physical performance and the uncompromising prestige of the night.
+                </p>
+</div>
+</section>
+<!-- Toguro's Vision -->
+<section class="py-xxl px-margin max-w-7xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-xl items-center">
+<div class="md:col-span-7 space-y-lg">
+<h2 class="font-headline-lg text-headline-lg uppercase italic border-l-4 border-primary-fixed pl-md">TOGURO'S VISION</h2>
+<div class="font-body-lg text-body-lg text-on-surface-variant space-y-md">
+<p>
+                            "I didn't build a mansion; I built a legacy. Goro da Mansão isn't just another energy supplement or a lifestyle beverage. It is the liquid manifestation of a promise: to never settle for average."
+                        </p>
+<p>
+                            From the first rep at dawn to the final toast at the VIP lounge, Toguro envisioned a brand that understands the duality of the high-performance individual. You work harder than everyone else; you deserve to party better than them too.
+                        </p>
+</div>
+<button class="bg-primary-fixed text-on-primary-fixed font-headline-md text-headline-md py-md px-xl uppercase w-full md:w-auto hover:opacity-90 active:scale-95 transition-all">
+                        JOIN THE MOVEMENT
+                    </button>
+</div>
+<div class="md:col-span-5 relative">
+<div class="cut-corner border border-outline-variant p-sm bg-surface-container">
+<img class="w-full aspect-square object-cover cut-corner" data-alt="A close-up, dramatic portrait of a muscular athlete in a dark, atmospheric setting. Strong rim lighting highlights the definition and intensity, with a hint of urban nightlife bokeh in the background. The color palette is dominated by deep blacks, metallic grays, and a sharp accent of neon yellow, capturing the raw power and polished finish of the brand identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpztmnJ3c6x0_wrr9dU4Cvcdh0y76i6bq0oYc8mMqS8v_SNFgTfAeDOX3Pi2RqiingY8ZagkAOAvIYbGnch5ng-JooITCMf_C1f_H0lC7fJM3PCM50-fjRh6kz1YnEmI5uipRCmb5x37rbzyi9p-5NER5S2aNV39oar46wSo_WS8f3tzmXkL6OMSKe_q76kMb4-ZoOsuLHzXfqtoHoKbbJ7cAUV6hSEFjD9Wh8z2JHeZHXfr1dK70fT5asC8ieavYEk3dUvdZEE98"/>
+</div>
+<div class="absolute -bottom-md -right-md bg-primary-fixed text-on-primary-fixed p-md font-label-mono text-label-mono uppercase tracking-widest">
+                        EST. 2024
+                    </div>
+</div>
+</div>
+</section>
+<!-- Core Values Bento Grid -->
+<section class="bg-surface-container-low py-xxl">
+<div class="px-margin max-w-7xl mx-auto">
+<div class="text-center mb-xl">
+<h2 class="font-headline-lg text-headline-lg uppercase mb-sm">BRAND VALUES</h2>
+<div class="h-1 w-24 bg-primary-fixed mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-lg">
+<!-- Value 1 -->
+<div class="bg-surface border border-outline-variant p-xl flex flex-col items-center text-center space-y-md hover:border-primary-fixed transition-colors duration-500 group">
+<div class="w-16 h-16 rounded-full border-2 border-primary-fixed flex items-center justify-center group-hover:bg-primary-fixed transition-all duration-300">
+<span class="material-symbols-outlined text-primary-fixed group-hover:text-on-primary-fixed" data-icon="fitness_center">fitness_center</span>
+</div>
+<h3 class="font-headline-md text-headline-md uppercase italic">PERFORMANCE</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Zero compromise on potency. Engineered for those who push their limits until the iron breaks.</p>
+</div>
+<!-- Value 2 -->
+<div class="bg-surface border border-outline-variant p-xl flex flex-col items-center text-center space-y-md hover:border-secondary-container transition-colors duration-500 group">
+<div class="w-16 h-16 rounded-full border-2 border-secondary-container flex items-center justify-center group-hover:bg-secondary-container transition-all duration-300">
+<span class="material-symbols-outlined text-secondary-container group-hover:text-on-secondary-container" data-icon="celebration">celebration</span>
+</div>
+<h3 class="font-headline-md text-headline-md uppercase italic">NIGHTLIFE</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Command the room. From velvet ropes to neon lights, we own the prestige of the nocturnal elite.</p>
+</div>
+<!-- Value 3 -->
+<div class="bg-surface border border-outline-variant p-xl flex flex-col items-center text-center space-y-md hover:border-tertiary-fixed-dim transition-colors duration-500 group">
+<div class="w-16 h-16 rounded-full border-2 border-tertiary-fixed-dim flex items-center justify-center group-hover:bg-tertiary-fixed-dim transition-all duration-300">
+<span class="material-symbols-outlined text-tertiary-fixed-dim group-hover:text-on-tertiary-fixed" data-icon="verified_user">verified_user</span>
+</div>
+<h3 class="font-headline-md text-headline-md uppercase italic">RESPONSIBILITY</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Elite status requires elite standards. We lead by example, promoting strength with discipline.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Lifestyle Gallery / Timeline -->
+<section class="py-xxl">
+<div class="px-margin max-w-7xl mx-auto mb-xl flex justify-between items-end">
+<div>
+<h2 class="font-headline-lg text-headline-lg uppercase italic">LIFESTYLE ARCHIVE</h2>
+<p class="font-label-mono text-label-mono text-primary-fixed uppercase">Visualizing the Elite Routine</p>
+</div>
+<div class="hidden md:block">
+<span class="font-label-mono text-label-mono text-on-surface-variant">01 // 04</span>
+</div>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-sm px-sm md:px-0">
+<div class="relative group overflow-hidden">
+<img class="aspect-[3/4] object-cover grayscale group-hover:grayscale-0 transition-all duration-700 scale-110 group-hover:scale-100" data-alt="A gritty action shot of a high-performance athlete training in a raw, concrete urban environment. The lighting is low-key with harsh highlights, capturing sweat and determination. The overall style is cinematic and edgy, using a dark-mode palette with vibrant pops of neon green to match the brand's aggressive fitness and nightlife aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnaPHSxx6VaKTiS91KHj9ZtHREYIcCsQislfr2EVAFUnaBVR6H5bt-XiylyvTHQAKLOGPzBXH4GzPIb-zXPL1epGb_qIQujfv_IMZTw6yIiojQVGCeVzmdNTj7mS_yqF5sm9zrEtnte-D_Cxls039HSC89bvQKLV-x5e4Qwwyv2YtRsmUM8wspUyHeYPGezAPeRk4g4l88pfzBv7SoATBXLqs3eZPg4FgwujOy_NWlyFdzkSypOuGmL1xlz4uD3Msh7P39-SMIfUU"/>
+<div class="absolute inset-0 bg-primary-fixed/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="font-headline-md text-headline-md text-on-primary-fixed uppercase italic">GRIND</span>
+</div>
+</div>
+<div class="relative group overflow-hidden md:mt-xl">
+<img class="aspect-[3/4] object-cover grayscale group-hover:grayscale-0 transition-all duration-700 scale-110 group-hover:scale-100" data-alt="A sophisticated, high-end cocktail bar setting with deep shadows and glowing amber and neon green lighting. Elegant glass bottles and premium mixers are displayed on a dark, reflective counter. The mood is exclusive and luxurious, representing the nightlife side of the brand's identity with sharp contrasts and polished surfaces." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQUpqx-6KUsLyGTOnNjdsWEIHkw_oynLz_CgG8H521r-rS3_UDYrw9mVzQ3lc8FYzLLa7QQXvqgFy8zSuGdYQxFqpLU4dKokRPlJEdg6RvrZlC8AQNYEEzhYLyHkmEk1u0lmRKzNl2RqBuVgfx12U7ub1tyf2JzhyPV1ZRY8WrGg-kLujJ0mgLAvuXCIUbmHIOpda6QZoJkK9GcO0OFcVCIyTqvNdttybFEnrGt2fPfcmC2Rzqc3i-p7D8bqtZ4uAcoFACu_QjKd8"/>
+<div class="absolute inset-0 bg-primary-fixed/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="font-headline-md text-headline-md text-on-primary-fixed uppercase italic">GLOW</span>
+</div>
+</div>
+<div class="relative group overflow-hidden">
+<img class="aspect-[3/4] object-cover grayscale group-hover:grayscale-0 transition-all duration-700 scale-110 group-hover:scale-100" data-alt="Close-up of heavy gym equipment and weights in a dark, atmospheric fitness center. The focus is on the textures of brushed metal and rubber, with dramatic side-lighting creating intense shadows. The image reinforces the brand's connection to strength and performance through a polished, high-contrast visual style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlySJZ86h7ZK4H6YttXCaUtGGJVXZSEz4tmCEbU-PEUBM5WhhSVBf-F3kVhUnTR7HXVAUDscavX7LjDwktmgO8DQ4KyhSBn4QoUHQZMdPZyGdapuYYGXdrVjgcQrEPkPpvsuiLMFsQM4mFVnYrLtfeyzan0Nu-M4QiG1DclFmcaZrenrSIqqOMjS1ha_FLMJXGGZra0f4lpsQeFLdRZGE0PIqPgsaoJYVeSyc5DPWuDZksYBUAljVAanJ2Fykzze79ZnWsjFYpSZw"/>
+<div class="absolute inset-0 bg-primary-fixed/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="font-headline-md text-headline-md text-on-primary-fixed uppercase italic">POWER</span>
+</div>
+</div>
+<div class="relative group overflow-hidden md:mt-xl">
+<img class="aspect-[3/4] object-cover grayscale group-hover:grayscale-0 transition-all duration-700 scale-110 group-hover:scale-100" data-alt="A vibrant, high-energy party scene in a VIP club atmosphere. Beams of light pierce through a dark, foggy space where a stylish crowd is gathered. The lighting effects favor intense gold and neon green tones, creating a sense of exclusivity and prestige that aligns with the brand's 'maromba' nightlife aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbvC49JPKNQDF-NTXLElI0rEO9kHrZMPhMKtVlJWzfbTReXtGQSi1dupu2mk6leSbrh5QW_VdieG6_mYbmY2y2h_3OSaD5j-G5ria7r5l7GTL_BnOW7pK_myibF8Eql-IcbKo0Fnw32-gxFdS0iCg0_Rh2-gXmtzX1ALBCxv0o7FhUHTLaqrqez_7Noe8YtO0pr9pFT6emauyVoeu7hUbJokGHgHJJ8KdW0DnZacPSD8G6GFZT_sKaBlJSKrZHS_VD9CZG7ZRII1o"/>
+<div class="absolute inset-0 bg-primary-fixed/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="font-headline-md text-headline-md text-on-primary-fixed uppercase italic">ELITE</span>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-xxl px-margin text-center">
+<div class="max-w-4xl mx-auto bg-surface border-2 border-primary-fixed p-xl relative overflow-hidden">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary-fixed/10 rotate-45 translate-x-16 -translate-y-16"></div>
+<h2 class="font-display-xl text-headline-lg md:text-display-xl uppercase mb-lg">READY TO <span class="text-primary-fixed">ASCEND</span>?</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-xl max-w-2xl mx-auto">
+                    Experience the ultimate synthesis of energy, performance, and luxury. Enter the world of Goro da Mansão.
+                </p>
+<div class="flex flex-col md:flex-row gap-md justify-center">
+<button class="bg-primary-fixed text-on-primary-fixed font-headline-md text-headline-md py-md px-xxl uppercase active:scale-95 transition-all">SHOP NOW</button>
+<button class="border-2 border-primary-fixed text-primary-fixed font-headline-md text-headline-md py-md px-xxl uppercase hover:bg-primary-fixed hover:text-on-primary-fixed transition-all">VIP LOUNGE</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-background dark:bg-background full-width border-t-4 border-primary-fixed">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-xl px-margin py-xxl max-w-7xl mx-auto">
+<div class="md:col-span-2">
+<div class="font-headline-lg text-headline-lg text-primary uppercase italic mb-md">GORO DA MANSÃO</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-sm">
+                    The premium standard for the modern elite. Forging strength and style in the heart of the mansion.
+                </p>
+</div>
+<div>
+<h4 class="font-label-mono text-label-mono text-primary-fixed uppercase mb-md">NAVIGATION</h4>
+<ul class="space-y-sm">
+<li><a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary-fixed transition-colors" href="faq.html">FAQ</a></li>
+<li><a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary-fixed transition-colors" href="terms.html">TERMS</a></li>
+<li><a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary-fixed transition-colors" href="shipping.html">SHIPPING</a></li>
+<li><a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary-fixed transition-colors" href="contato.html">CONTACT</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-mono text-label-mono text-primary-fixed uppercase mb-md">FOLLOW THE LEGACY</h4>
+<div class="flex gap-md">
+<span class="material-symbols-outlined text-on-surface-variant hover:text-primary-fixed cursor-pointer transition-colors" data-icon="star">star</span>
+<span class="material-symbols-outlined text-on-surface-variant hover:text-primary-fixed cursor-pointer transition-colors" data-icon="local_fire_department">local_fire_department</span>
+<span class="material-symbols-outlined text-on-surface-variant hover:text-primary-fixed cursor-pointer transition-colors" data-icon="workspace_premium">workspace_premium</span>
+</div>
+</div>
+</div>
+<div class="px-margin py-md border-t border-outline-variant max-w-7xl mx-auto text-center">
+<p class="font-label-mono text-label-mono text-on-surface-variant">© 2024 GORO DA MANSÃO. FOR THE ELITE ONLY.</p>
+</div>
+</footer>
+</body></html>

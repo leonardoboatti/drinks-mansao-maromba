@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Hanken+Grotesk:wght@400;700&amp;family=Space+Mono:wght@400;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary": "#ffb1c2",
+                    "background": "#1f0e12",
+                    "surface-bright": "#493338",
+                    "inverse-on-surface": "#402b2f",
+                    "on-error-container": "#ffdad6",
+                    "surface-tint": "#ffb1c2",
+                    "on-secondary": "#66002b",
+                    "inverse-surface": "#fcdae0",
+                    "tertiary": "#64df73",
+                    "on-tertiary-container": "#00320c",
+                    "error-container": "#93000a",
+                    "tertiary-container": "#22a642",
+                    "surface-container-low": "#29161b",
+                    "surface-container-high": "#392429",
+                    "on-primary-fixed-variant": "#8f003f",
+                    "on-secondary-fixed": "#3f0018",
+                    "surface-variant": "#442f33",
+                    "on-primary-fixed": "#3f0018",
+                    "on-primary-container": "#590025",
+                    "surface": "#1f0e12",
+                    "on-surface-variant": "#e5bcc4",
+                    "outline-variant": "#5c3f45",
+                    "on-secondary-container": "#ff96af",
+                    "tertiary-fixed": "#81fc8c",
+                    "primary": "#ffb1c2",
+                    "on-surface": "#fcdae0",
+                    "on-background": "#fcdae0",
+                    "on-tertiary-fixed": "#002106",
+                    "on-error": "#690005",
+                    "surface-container-highest": "#442f33",
+                    "on-secondary-fixed-variant": "#8f033f",
+                    "primary-fixed-dim": "#ffb1c2",
+                    "inverse-primary": "#bb0055",
+                    "outline": "#ac878e",
+                    "primary-fixed": "#ffd9df",
+                    "error": "#ffb4ab",
+                    "secondary-fixed-dim": "#ffb1c2",
+                    "secondary-fixed": "#ffd9df",
+                    "on-tertiary-fixed-variant": "#00531a",
+                    "surface-container": "#2d1a1f",
+                    "on-tertiary": "#00390f",
+                    "surface-dim": "#1f0e12",
+                    "on-primary": "#66002b",
+                    "surface-container-lowest": "#1a090d",
+                    "tertiary-fixed-dim": "#64df73",
+                    "secondary-container": "#8f033f",
+                    "primary-container": "#ff4c87"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "md": "16px",
+                    "xl": "40px",
+                    "xxl": "80px",
+                    "gutter": "20px",
+                    "xs": "4px",
+                    "margin": "24px",
+                    "unit": "4px",
+                    "sm": "8px",
+                    "lg": "24px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Hanken Grotesk"],
+                    "headline-lg": ["Anton"],
+                    "label-mono": ["Space Mono"],
+                    "headline-md": ["Anton"],
+                    "display-xl": ["Anton"],
+                    "body-md": ["Hanken Grotesk"]
+            },
+            "fontSize": {
+                    "body-lg": ["18px", {"lineHeight": "160%", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                    "headline-lg": ["48px", {"lineHeight": "110%", "letterSpacing": "0.04em", "fontWeight": "400"}],
+                    "label-mono": ["12px", {"lineHeight": "100%", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                    "headline-md": ["32px", {"lineHeight": "110%", "letterSpacing": "0.04em", "fontWeight": "400"}],
+                    "display-xl": ["80px", {"lineHeight": "100%", "letterSpacing": "0.02em", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "160%", "letterSpacing": "0.01em", "fontWeight": "400"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        body {
+            background-color: #110d0e;
+            background-image: radial-gradient(circle at 2px 2px, rgba(255, 177, 194, 0.05) 1px, transparent 0);
+            background-size: 40px 40px;
+        }
+        .cut-corner {
+            clip-path: polygon(0 0, calc(100% - 20px) 0, 100% 20px, 100% 100%, 0 100%);
+        }
+        .glow-magenta {
+            box-shadow: 0 0 15px rgba(252, 0, 117, 0.3);
+        }
+        .glass-surface {
+            background: rgba(139, 112, 117, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(139, 112, 117, 0.2);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="text-on-surface font-body-md overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="flex justify-between items-center w-full px-margin h-20 bg-background/95 backdrop-blur-md z-50 fixed top-0 border-b-2 border-outline-variant/30">
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined text-primary cursor-pointer active:scale-95 duration-100">menu</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg tracking-widest text-primary dark:text-primary uppercase">ELITE LOGISTICS</h1>
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined text-primary cursor-pointer active:scale-95 duration-100">shopping_cart</span>
+</div>
+</header>
+<main class="pt-20 pb-32 max-w-[1200px] mx-auto px-margin">
+<!-- Hero Section -->
+<section class="mt-xl mb-xxl relative h-[400px] flex items-center overflow-hidden rounded-xl border border-outline-variant/30">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-40 mix-blend-luminosity" data-alt="A high-contrast cinematic shot of a matte black logistics van speeding through a neon-lit cyberpunk city street at night. The lighting is dominated by electric magenta and deep shadows, reflecting the elite fitness brand aesthetic. The atmosphere is intense, tactical, and premium, with blurred city lights creating a sense of extreme speed and efficiency." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBeWchxNgrpLc_wQko_FZhX9eYLmrGnQBirCs7JMkeoFdUOJ8tuMM4zVcIj6QvZAsVR1yvD--xU4gM8XwZX6VE5wu-Er2Vx6AZVg1_BXBVzOK7L9aNQRbrYNDs1aLDkWwLM_5X6prHRJs43pPD7YaAwjz6g3GOKEfT-42Keslb8ckaw4MllCy0F-Qp14jU8YTX2_JxTY_Oba02UvthF2C2B_MleOk4gSEOSiHzAxRbKLCXviMEVEo-2L3F2NXx89ruQoEfDDWKEe0w"/>
+<div class="absolute inset-0 bg-gradient-to-r from-background via-background/60 to-transparent"></div>
+</div>
+<div class="relative z-10 px-xl max-w-2xl">
+<span class="font-label-mono text-label-mono bg-primary/10 border border-primary text-primary px-sm py-xs mb-md inline-block">TACTICAL ASSET MOVEMENT</span>
+<h2 class="font-display-xl text-display-xl text-primary uppercase mb-md leading-none">Stealth Delivery</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg">Our logistical network operates under the radar to ensure your performance gear arrives with surgical precision. No delays, no excuses.</p>
+</div>
+</section>
+<!-- Shipping Methods Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-lg mb-xxl">
+<!-- VIP Express -->
+<div class="md:col-span-7 glass-surface p-xl cut-corner flex flex-col justify-between group hover:border-primary/50 transition-all duration-300">
+<div>
+<div class="flex justify-between items-start mb-lg">
+<span class="material-symbols-outlined text-primary text-[48px]" style="font-variation-settings: 'FILL' 1;">local_shipping</span>
+<span class="font-label-mono text-label-mono text-tertiary">STATUS: PRIORITY</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface uppercase mb-sm">24-48H VIP Express</h3>
+<p class="text-on-surface-variant mb-xl">Reserved for Elite Tier members. Rapid deployment of assets to your coordinates within two business days. Fully tracked and prioritized by our ground handlers.</p>
+</div>
+<div class="h-2 bg-surface-container-highest w-full overflow-hidden">
+<div class="h-full bg-tertiary w-3/4 shadow-[0_0_10px_#64df73]"></div>
+</div>
+</div>
+<!-- Standard -->
+<div class="md:col-span-5 glass-surface p-xl cut-corner border-outline-variant/30 flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start mb-lg">
+<span class="material-symbols-outlined text-on-surface-variant text-[48px]">package</span>
+<span class="font-label-mono text-label-mono text-on-surface-variant">STATUS: ROUTINE</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface uppercase mb-sm">Standard Shipping</h3>
+<p class="text-on-surface-variant">Reliable 3-5 day delivery window. Managed through our secure logistics partners for maximum efficiency.</p>
+</div>
+<button class="w-full bg-transparent border-2 border-secondary text-secondary py-md font-headline-md uppercase mt-lg hover:bg-secondary/10 transition-colors">View Timeline</button>
+</div>
+</div>
+<!-- Tracking Section -->
+<section class="mb-xxl">
+<div class="flex items-center gap-md mb-xl">
+<span class="h-px flex-1 bg-outline-variant/30"></span>
+<h2 class="font-headline-lg text-headline-lg text-primary uppercase px-md">Track Your Stash</h2>
+<span class="h-px flex-1 bg-outline-variant/30"></span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-lg">
+<div class="flex flex-col items-center text-center p-lg">
+<div class="w-16 h-16 rounded-full border-2 border-primary flex items-center justify-center mb-md glow-magenta">
+<span class="font-headline-md text-primary">01</span>
+</div>
+<h4 class="font-headline-md text-on-surface uppercase mb-xs">Aquire ID</h4>
+<p class="text-on-surface-variant">Retrieve your unique Mission ID from your deployment email.</p>
+</div>
+<div class="flex flex-col items-center text-center p-lg">
+<div class="w-16 h-16 rounded-full border-2 border-primary flex items-center justify-center mb-md glow-magenta">
+<span class="font-headline-md text-primary">02</span>
+</div>
+<h4 class="font-headline-md text-on-surface uppercase mb-xs">Scan Intel</h4>
+<p class="text-on-surface-variant">Input your ID into our secure terminal to decrypt live location data.</p>
+</div>
+<div class="flex flex-col items-center text-center p-lg">
+<div class="w-16 h-16 rounded-full border-2 border-primary flex items-center justify-center mb-md glow-magenta">
+<span class="font-headline-md text-primary">03</span>
+</div>
+<h4 class="font-headline-md text-on-surface uppercase mb-xs">Intercept</h4>
+<p class="text-on-surface-variant">Monitor movement until the package reaches your drop zone.</p>
+</div>
+</div>
+<div class="mt-lg glass-surface p-lg rounded-lg border-2 border-primary/20">
+<div class="flex flex-col md:flex-row gap-md">
+<input class="flex-1 bg-surface-container-lowest border-b-2 border-outline focus:border-primary focus:ring-0 text-on-surface font-label-mono py-md px-lg transition-all" placeholder="ENTER MISSION ID (e.g., GORO-XXXX-772)" type="text"/>
+<button class="bg-primary text-on-primary font-headline-md uppercase px-xl py-md active:scale-95 duration-100">Decrypt Tracking</button>
+</div>
+</div>
+</section>
+<!-- Global Deployment -->
+<section class="grid grid-cols-1 md:grid-cols-2 gap-xxl items-center mb-xxl">
+<div>
+<span class="font-label-mono text-label-mono text-tertiary mb-sm block">OPERATIONAL CAPACITY: WORLDWIDE</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface uppercase mb-lg leading-tight">Global Deployment</h2>
+<p class="text-body-lg text-on-surface-variant mb-lg">We execute worldwide drops. Note that international orders may be subject to local customs decryption fees and inspections. Our logistics team handles the paperwork, but your local protocols apply.</p>
+<div class="space-y-md">
+<div class="flex items-center gap-md group">
+<span class="material-symbols-outlined text-primary">public</span>
+<span class="font-body-lg text-on-surface group-hover:text-primary transition-colors">Cross-border clearance handling</span>
+</div>
+<div class="flex items-center gap-md group">
+<span class="material-symbols-outlined text-primary">description</span>
+<span class="font-body-lg text-on-surface group-hover:text-primary transition-colors">Automated customs documentation</span>
+</div>
+<div class="flex items-center gap-md group">
+<span class="material-symbols-outlined text-primary">security</span>
+<span class="font-body-lg text-on-surface group-hover:text-primary transition-colors">Insured international transit</span>
+</div>
+</div>
+</div>
+<div class="relative group">
+<div class="absolute -inset-1 bg-gradient-to-r from-primary to-secondary rounded-xl blur opacity-25 group-hover:opacity-50 transition duration-1000 group-hover:duration-200"></div>
+<div class="relative bg-background rounded-xl overflow-hidden border border-outline-variant/30">
+<img class="w-full h-80 object-cover grayscale brightness-50" data-alt="A dark and moody world map rendered in digital wireframe style with glowing connection lines between major global hubs. The aesthetic is high-tech military logistics, with subtle magenta light points representing delivery destinations. The lighting is low-key, emphasizing a tactical, stealth-like global operation." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVyO5a8Jc-tk7ENgcBxQEN8em17OJTx5VThJWIXv6X2Ur7iAnTGa-GlG963vORNCq7reebmBHKrHrAXlj5S46Uj6ai_aGRLxLy0-mhegTn5y4ikuSBVsLPewGbKvVN4rfGzqLxKT1hkOHVtswF2PWO8yXBzTCrij74rKPD20G3THXwUIlVUJM4EDA3ZT7qWbbjKxxo1r6U-R5HHKgBRFBA2G7b7YIlrvWnbNYJIq4F3qhQyYIXOvH81vsVEGkGoAYzR-0S0pxNn1I"/>
+<div class="absolute bottom-0 left-0 right-0 p-lg bg-gradient-to-t from-background to-transparent">
+<span class="font-label-mono text-label-mono text-primary">ACTIVE DROP ZONES: 142 COUNTRIES</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Logistics Support -->
+<section class="glass-surface p-xxl text-center cut-corner relative overflow-hidden">
+<div class="absolute top-0 right-0 p-md opacity-10">
+<span class="material-symbols-outlined text-[120px]">support_agent</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary uppercase mb-md">Logistics Support</h2>
+<p class="font-body-lg text-on-surface-variant mb-xl max-w-2xl mx-auto">Issue with your deployment? Our concierge team is standing by to resolve any tactical errors in your shipment.</p>
+<div class="flex flex-col md:flex-row gap-lg justify-center">
+<a class="flex items-center gap-md bg-surface-container-high px-xl py-md border border-outline-variant/50 hover:border-primary transition-all group" href="mailto:hq@goromansao.com">
+<span class="material-symbols-outlined text-primary">mail</span>
+<span class="font-headline-md uppercase text-on-surface group-hover:text-primary">Contact HQ</span>
+</a>
+<a class="flex items-center gap-md bg-surface-container-high px-xl py-md border border-outline-variant/50 hover:border-primary transition-all group" href="#">
+<span class="material-symbols-outlined text-primary">chat</span>
+<span class="font-headline-md uppercase text-on-surface group-hover:text-primary">Live Terminal</span>
+</a>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 flex justify-around items-center px-4 py-3 pb-safe bg-surface-container dark:bg-surface-container border-t-2 border-outline-variant/30 shadow-[0_-4px_20px_rgba(255,177,194,0.1)] rounded-t-xl md:hidden">
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2 hover:bg-surface-bright/50 transition-all active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-mono text-label-mono uppercase mt-1">HQ</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2 hover:bg-surface-bright/50 transition-all active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined">liquor</span>
+<span class="font-label-mono text-label-mono uppercase mt-1">ARSENAL</span>
+</a>
+<a class="flex flex-col items-center justify-center text-primary bg-secondary-container/20 rounded-lg p-2 active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">local_shipping</span>
+<span class="font-label-mono text-label-mono uppercase mt-1">LOGISTICS</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2 hover:bg-surface-bright/50 transition-all active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined">article</span>
+<span class="font-label-mono text-label-mono uppercase mt-1">INTEL</span>
+</a>
+</nav>
+<!-- Background Noise Texture Overlay -->
+<div class="fixed inset-0 pointer-events-none opacity-[0.03] z-[100]" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBFr2kCTpv_Y5D_bmERXXTvaaiGbruHgJO3zFiN_IIyKj1WI7Qn1zUrvGY_ZGnRy5fztuqrNnhtZeLy8M1wwkJOgNdvvUv6xZocMMxXaOVIsIl_A_FhBq5S9I9g__NqvngPLN9dl0hcSQP3kf4D02XdMyK76fyKTjbJrG7hRlq-PVdGLcbahsQlUDBt2ks92gu38OfBNbInycy1_d4_pnJp_n3MV4gQKA6ijMdXP7ZkSXblguAWMCoiDwDxw8_gJ5VypZJVixbf65M');"></div>
+</body></html>

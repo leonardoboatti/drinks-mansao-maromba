@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&amp;family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">tailwind.config = {darkMode: "class", theme: {extend: {colors: {outline: "#ac878e", "on-primary-fixed-variant": "#8f003f", "tertiary-container": "#22a642", "tertiary-fixed": "#81fc8c", "secondary-fixed": "#ffd9df", "tertiary-fixed-dim": "#64df73", "surface-container-lowest": "#1a090d", "on-tertiary-fixed": "#002106", "surface-variant": "#442f33", "on-surface-variant": "#e5bcc4", primary: "#ffb1c2", "on-secondary-fixed": "#3f0018", background: "#1f0e12", tertiary: "#64df73", "inverse-surface": "#fcdae0", "on-background": "#fcdae0", "on-error-container": "#ffdad6", error: "#ffb4ab", "surface-bright": "#493338", "on-primary": "#66002b", "secondary-container": "#8f033f", secondary: "#ffb1c2", "on-secondary-container": "#ff96af", surface: "#1f0e12", "surface-tint": "#ffb1c2", "surface-container-high": "#392429", "on-secondary-fixed-variant": "#8f033f", "on-surface": "#fcdae0", "surface-container": "#2d1a1f", "surface-container-highest": "#442f33", "on-tertiary-container": "#00320c", "on-error": "#690005", "on-primary-container": "#590025", "surface-container-low": "#29161b", "surface-dim": "#1f0e12", "primary-container": "#ff4c87", "primary-fixed": "#ffd9df", "primary-fixed-dim": "#ffb1c2", "on-tertiary-fixed-variant": "#00531a", "error-container": "#93000a", "on-primary-fixed": "#3f0018", "inverse-primary": "#bb0055", "secondary-fixed-dim": "#ffb1c2", "on-tertiary": "#00390f", "on-secondary": "#66002b", "outline-variant": "#5c3f45", "inverse-on-surface": "#402b2f"}, borderRadius: {DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px"}, spacing: {xs: "4px", lg: "24px", unit: "4px", md: "16px", xxl: "80px", margin: "24px", gutter: "20px", xl: "40px", sm: "8px"}, fontFamily: {"headline-lg": ["Anton"], "body-md": ["Hanken Grotesk"], "body-lg": ["Hanken Grotesk"], "headline-md": ["Anton"], "label-mono": ["Space Mono"], "display-xl": ["Anton"]}, fontSize: {"headline-lg": ["48px", {lineHeight: "110%", letterSpacing: "0.04em", fontWeight: "400"}], "body-md": ["16px", {lineHeight: "160%", letterSpacing: "0.01em", fontWeight: "400"}], "body-lg": ["18px", {lineHeight: "160%", letterSpacing: "0.01em", fontWeight: "400"}], "headline-md": ["32px", {lineHeight: "110%", letterSpacing: "0.04em", fontWeight: "400"}], "label-mono": ["12px", {lineHeight: "100%", letterSpacing: "0.1em", fontWeight: "700"}], "display-xl": ["80px", {lineHeight: "100%", letterSpacing: "0.02em", fontWeight: "400"}]}}}};</script>
+<style>
+        body {
+            background-color: #0a0a0a;
+            background-image: radial-gradient(circle at 2px 2px, rgba(255, 255, 255, 0.05) 1px, transparent 0);
+            background-size: 40px 40px;
+        }
+        .noise-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 9999;
+            opacity: 0.05;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+        }
+        .cut-corner {
+            clip-path: polygon(0 0, calc(100% - 20px) 0, 100% 20px, 100% 100%, 0 100%);
+        }
+        .glow-green {
+            box-shadow: 0 0 15px rgba(204, 255, 0, 0.2);
+        }
+    </style>
+</head>
+<body class="text-on-background font-body-md overflow-x-hidden">
+<div class="noise-overlay"></div>
+<!-- Navigation Shell -->
+<nav class="bg-background/80 dark:bg-background/80 backdrop-blur-md docked full-width top-0 sticky z-50 border-b border-outline-variant dark:border-outline-variant flat no shadows">
+<div class="flex justify-between items-center w-full px-margin py-md max-w-7xl mx-auto">
+<a href="index.html"><a href="index.html"><div class="font-headline-md text-headline-md tracking-tighter uppercase text-primary dark:text-primary">GORO DA MANSÃO</div></a></a>
+<div class="hidden md:flex gap-xl items-center">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-mono text-label-mono" href="colecao.html">SHOP</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-mono text-label-mono" href="sobre.html">STORY</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-mono text-label-mono" href="mixology.html">MIXOLOGY</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-mono text-label-mono" href="vip.html">VIP</a>
+</div>
+<div class="flex items-center gap-md">
+<button onclick="window.location.href='carrinho.html'" onclick="window.location.href='carrinho.html'" class="material-symbols-outlined text-primary hover:bg-surface-variant/20 transition-all duration-300 p-sm rounded-full">shopping_cart</button>
+<button onclick="window.location.href='login.html'" onclick="window.location.href='login.html'" class="material-symbols-outlined text-primary hover:bg-surface-variant/20 transition-all duration-300 p-sm rounded-full">person</button>
+</div>
+</div>
+</nav>
+<main class="max-w-7xl mx-auto px-margin">
+<!-- Hero Section -->
+<section class="py-xxl text-center">
+<span class="font-label-mono text-label-mono text-primary-fixed border border-primary-fixed/30 px-md py-xs inline-block mb-md uppercase italic">Elite Intelligence</span>
+<h1 class="font-display-xl text-display-xl uppercase mb-lg">INTEL HUB</h1>
+<p class="font-body-lg text-body-lg max-w-2xl mx-auto text-on-surface-variant">Everything you need to know about the most exclusive performance beverage in the game. No excuses, just facts.</p>
+</section>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-xl pb-xxl">
+<!-- Sidebar Navigation -->
+<aside class="lg:col-span-3">
+<div class="bg-surface dark:bg-surface border border-outline-variant p-lg flex flex-col gap-sm sticky top-32 cut-corner">
+<h3 class="font-label-mono text-label-mono text-primary-fixed mb-md px-sm">CATEGORIES</h3>
+<button class="bg-primary-fixed text-on-primary-fixed rounded-none font-bold italic uppercase flex items-center justify-between p-md translate-x-1 transition-all">
+<span class="font-label-mono text-label-mono">Product</span>
+<span class="material-symbols-outlined">inventory_2</span>
+</button>
+<button class="text-on-surface-variant hover:bg-surface-container-highest flex items-center justify-between p-md transition-all">
+<span class="font-label-mono text-label-mono">Shipping</span>
+<span class="material-symbols-outlined">local_shipping</span>
+</button>
+<button class="text-on-surface-variant hover:bg-surface-container-highest flex items-center justify-between p-md transition-all">
+<span class="font-label-mono text-label-mono">Consumption</span>
+<span class="material-symbols-outlined">liquor</span>
+</button>
+<button class="text-on-surface-variant hover:bg-surface-container-highest flex items-center justify-between p-md transition-all">
+<span class="font-label-mono text-label-mono">Safety</span>
+<span class="material-symbols-outlined">security</span>
+</button>
+</div>
+</aside>
+<!-- FAQ Accordions -->
+<div class="lg:col-span-9 space-y-xl">
+<!-- Category Section -->
+<div id="product-intel">
+<div class="flex items-center gap-md mb-lg">
+<span class="material-symbols-outlined text-primary-fixed text-4xl">inventory_2</span>
+<h2 class="font-headline-md text-headline-md uppercase italic">Product Intel</h2>
+</div>
+<div class="space-y-md">
+<!-- Accordion Item 1 -->
+<div class="bg-surface-container-low border border-outline-variant hover:border-primary-fixed/50 transition-colors">
+<details class="group" open="">
+<summary class="flex justify-between items-center p-lg cursor-pointer list-none">
+<h4 class="font-body-lg text-body-lg font-bold uppercase tracking-wide">What defines 'Goro da Mansão' as elite?</h4>
+<span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="px-lg pb-lg border-t border-outline-variant/30 pt-md">
+<p class="text-on-surface-variant font-body-md leading-relaxed">
+                                        Unlike standard mixers, Goro is formulated with high-performance botanical extracts and a proprietary electrolyte blend designed to maintain mental clarity while you're owning the VIP floor. It's the intersection of gym discipline and nightlife prestige.
+                                    </p>
+</div>
+</details>
+</div>
+<!-- Accordion Item 2 -->
+<div class="bg-surface-container-low border border-outline-variant hover:border-primary-fixed/50 transition-colors">
+<details class="group">
+<summary class="flex justify-between items-center p-lg cursor-pointer list-none">
+<h4 class="font-body-lg text-body-lg font-bold uppercase tracking-wide">Is this a pre-workout or a mixer?</h4>
+<span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="px-lg pb-lg border-t border-outline-variant/30 pt-md">
+<p class="text-on-surface-variant font-body-md leading-relaxed">
+                                        It's a "Performance Lifestyle Beverage." While it contains elements familiar to the maromba culture, it is specifically balanced for social environments where looking and feeling elite is the only objective.
+                                    </p>
+</div>
+</details>
+</div>
+</div>
+</div>
+<!-- Shipping Intel -->
+<div id="shipping-intel">
+<div class="flex items-center gap-md mb-lg">
+<span class="material-symbols-outlined text-primary-fixed text-4xl">local_shipping</span>
+<h2 class="font-headline-md text-headline-md uppercase italic">Stealth Logistics</h2>
+</div>
+<div class="space-y-md">
+<div class="bg-surface-container-low border border-outline-variant hover:border-primary-fixed/50 transition-colors">
+<details class="group">
+<summary class="flex justify-between items-center p-lg cursor-pointer list-none">
+<h4 class="font-body-lg text-body-lg font-bold uppercase tracking-wide">How fast does the supply reach the base?</h4>
+<span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="px-lg pb-lg border-t border-outline-variant/30 pt-md">
+<p class="text-on-surface-variant font-body-md leading-relaxed">
+                                        Standard deployment takes 3-5 business days. VIP members receive priority logistics, often seeing arrival within 48 hours of order confirmation.
+                                    </p>
+</div>
+</details>
+</div>
+</div>
+</div>
+<!-- CTA Support Section -->
+<div class="mt-xxl bg-surface-container-highest border border-primary-fixed p-xl relative overflow-hidden cut-corner">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary-fixed opacity-5 translate-x-16 -translate-y-16 rotate-45"></div>
+<div class="relative z-10 flex flex-col md:flex-row items-center justify-between gap-xl">
+<div>
+<h3 class="font-headline-md text-headline-md uppercase mb-sm">STILL HAVE QUESTIONS?</h3>
+<p class="text-on-surface-variant font-body-md">Our concierge team is standing by for the elite 24/7.</p>
+</div>
+<button class="bg-primary-fixed text-on-primary-fixed font-headline-md text-headline-md px-xl py-md uppercase italic hover:scale-105 transition-transform active:scale-95 glow-green">
+                            CONTACT CONCIERGE
+                        </button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Visual Divider -->
+<div class="max-w-7xl mx-auto px-margin py-xxl">
+<div class="h-[1px] bg-gradient-to-r from-transparent via-outline-variant to-transparent w-full"></div>
+</div>
+<!-- Footer -->
+<footer class="bg-background dark:bg-background border-t-4 border-primary-fixed full-width">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-xl px-margin py-xxl max-w-7xl mx-auto">
+<div class="md:col-span-1">
+<div class="font-headline-lg text-headline-lg text-primary uppercase italic mb-md">GORO</div>
+<p class="text-on-surface-variant font-body-md leading-tight">THE SUPREME FUEL FOR THE MODERN MAROMBA. DOMINATE THE GYM, COMMAND THE NIGHT.</p>
+</div>
+<div class="flex flex-col gap-sm">
+<h4 class="font-label-mono text-label-mono text-primary mb-md">NAVIGATE</h4>
+<a class="text-on-surface-variant hover:text-primary-fixed transition-colors font-body-md" href="colecao.html">SHOP</a>
+<a class="text-on-surface-variant hover:text-primary-fixed transition-colors font-body-md" href="sobre.html">STORY</a>
+<a class="text-on-surface-variant hover:text-primary-fixed transition-colors font-body-md" href="mixology.html">MIXOLOGY</a>
+<a class="text-on-surface-variant hover:text-primary-fixed transition-colors font-body-md" href="vip.html">VIP LOUNGE</a>
+</div>
+<div class="flex flex-col gap-sm">
+<h4 class="font-label-mono text-label-mono text-primary mb-md">LEGAL</h4>
+<a class="text-on-surface-variant hover:text-primary-fixed transition-colors font-body-md" href="faq.html">FAQ</a>
+<a class="text-on-surface-variant hover:text-primary-fixed transition-colors font-body-md" href="terms.html">TERMS</a>
+<a class="text-on-surface-variant hover:text-primary-fixed transition-colors font-body-md" href="shipping.html">SHIPPING</a>
+<a class="text-on-surface-variant hover:text-primary-fixed transition-colors font-body-md" href="contato.html">CONTACT</a>
+</div>
+<div class="flex flex-col gap-sm">
+<h4 class="font-label-mono text-label-mono text-primary mb-md">SOCIAL</h4>
+<div class="flex gap-md">
+<span class="material-symbols-outlined text-primary-fixed cursor-pointer hover:opacity-70 transition-opacity">share_reviews</span>
+<span class="material-symbols-outlined text-primary-fixed cursor-pointer hover:opacity-70 transition-opacity">camera_enhance</span>
+<span class="material-symbols-outlined text-primary-fixed cursor-pointer hover:opacity-70 transition-opacity">rocket_launch</span>
+</div>
+<div class="mt-md">
+<p class="font-label-mono text-label-mono text-on-surface-variant uppercase">© 2024 GORO DA MANSÃO. FOR THE ELITE ONLY.</p>
+</div>
+</div>
+</div>
+</footer>
+<!-- Bottom Nav for Mobile -->
+<nav class="md:hidden fixed bottom-0 left-0 right-0 bg-background/95 backdrop-blur-xl border-t border-outline-variant z-50 px-md py-sm">
+<div class="flex justify-around items-center">
+<button class="flex flex-col items-center gap-xs text-on-surface-variant">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-label-mono">HOME</span>
+</button>
+<button class="flex flex-col items-center gap-xs text-primary-fixed">
+<span class="material-symbols-outlined">help</span>
+<span class="text-[10px] font-label-mono">FAQ</span>
+</button>
+<button class="flex flex-col items-center gap-xs text-on-surface-variant">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span class="text-[10px] font-label-mono">SHOP</span>
+</button>
+<button class="flex flex-col items-center gap-xs text-on-surface-variant">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-label-mono">VIP</span>
+</button>
+</div>
+</nav>
+</body></html>

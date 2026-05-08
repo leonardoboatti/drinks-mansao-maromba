@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>GORO DA MANSÃO | COLLECTIONS</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Hanken+Grotesk:wght@400;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        body {
+            background-color: #0a0a0a;
+            color: #e2e4cf;
+            font-family: 'Hanken Grotesk', sans-serif;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E");
+        }
+        .cut-corner {
+            clip-path: polygon(0 0, 92% 0, 100% 8%, 100% 100%, 0 100%);
+        }
+        .glow-green {
+            box-shadow: 0 0 15px rgba(204, 255, 0, 0.2);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<script id="tailwind-config">tailwind.config = {darkMode: "class", theme: {extend: {colors: {outline: "#ac878e", "on-primary-fixed-variant": "#8f003f", "tertiary-container": "#22a642", "tertiary-fixed": "#81fc8c", "secondary-fixed": "#ffd9df", "tertiary-fixed-dim": "#64df73", "surface-container-lowest": "#1a090d", "on-tertiary-fixed": "#002106", "surface-variant": "#442f33", "on-surface-variant": "#e5bcc4", primary: "#ffb1c2", "on-secondary-fixed": "#3f0018", background: "#1f0e12", tertiary: "#64df73", "inverse-surface": "#fcdae0", "on-background": "#fcdae0", "on-error-container": "#ffdad6", error: "#ffb4ab", "surface-bright": "#493338", "on-primary": "#66002b", "secondary-container": "#8f033f", secondary: "#ffb1c2", "on-secondary-container": "#ff96af", surface: "#1f0e12", "surface-tint": "#ffb1c2", "surface-container-high": "#392429", "on-secondary-fixed-variant": "#8f033f", "on-surface": "#fcdae0", "surface-container": "#2d1a1f", "surface-container-highest": "#442f33", "on-tertiary-container": "#00320c", "on-error": "#690005", "on-primary-container": "#590025", "surface-container-low": "#29161b", "surface-dim": "#1f0e12", "primary-container": "#ff4c87", "primary-fixed": "#ffd9df", "primary-fixed-dim": "#ffb1c2", "on-tertiary-fixed-variant": "#00531a", "error-container": "#93000a", "on-primary-fixed": "#3f0018", "inverse-primary": "#bb0055", "secondary-fixed-dim": "#ffb1c2", "on-tertiary": "#00390f", "on-secondary": "#66002b", "outline-variant": "#5c3f45", "inverse-on-surface": "#402b2f"}, borderRadius: {DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px"}, spacing: {xs: "4px", lg: "24px", unit: "4px", md: "16px", xxl: "80px", margin: "24px", gutter: "20px", xl: "40px", sm: "8px"}, fontFamily: {"headline-lg": ["Anton"], "body-md": ["Hanken Grotesk"], "body-lg": ["Hanken Grotesk"], "headline-md": ["Anton"], "label-mono": ["Space Mono"], "display-xl": ["Anton"]}, fontSize: {"headline-lg": ["48px", {lineHeight: "110%", letterSpacing: "0.04em", fontWeight: "400"}], "body-md": ["16px", {lineHeight: "160%", letterSpacing: "0.01em", fontWeight: "400"}], "body-lg": ["18px", {lineHeight: "160%", letterSpacing: "0.01em", fontWeight: "400"}], "headline-md": ["32px", {lineHeight: "110%", letterSpacing: "0.04em", fontWeight: "400"}], "label-mono": ["12px", {lineHeight: "100%", letterSpacing: "0.1em", fontWeight: "700"}], "display-xl": ["80px", {lineHeight: "100%", letterSpacing: "0.02em", fontWeight: "400"}]}}}};</script>
+</head>
+<body class="bg-background">
+<!-- TopNavBar -->
+<header class="bg-background/80 dark:bg-background/80 backdrop-blur-md border-b border-outline-variant dark:border-outline-variant docked full-width top-0 sticky z-50 flat no shadows">
+<div class="flex justify-between items-center w-full px-margin py-md max-w-7xl mx-auto">
+<a href="index.html"><a href="index.html"><div class="font-headline-md text-headline-md tracking-tighter uppercase text-primary dark:text-primary">GORO DA MANSÃO</div></a></a>
+<nav class="hidden md:flex items-center gap-xl">
+<a class="font-label-mono text-label-mono text-primary-fixed border-b-2 border-primary-fixed pb-1" href="colecao.html">SHOP</a>
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary transition-colors" href="sobre.html">STORY</a>
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary transition-colors" href="mixology.html">MIXOLOGY</a>
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary transition-colors" href="vip.html">VIP</a>
+</nav>
+<div class="flex items-center gap-md">
+<button class="material-symbols-outlined text-primary hover:bg-surface-variant/20 p-xs transition-all" data-icon="search">search</button>
+<button onclick="window.location.href='login.html'" onclick="window.location.href='login.html'" class="material-symbols-outlined text-primary hover:bg-surface-variant/20 p-xs transition-all" data-icon="person">person</button>
+<button class="material-symbols-outlined text-primary hover:bg-surface-variant/20 p-xs transition-all relative" data-icon="shopping_cart">
+                    shopping_cart
+                    <span class="absolute -top-1 -right-1 bg-primary-fixed text-on-primary-fixed text-[10px] w-4 h-4 flex items-center justify-center rounded-full font-bold">3</span>
+</button>
+</div>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-margin py-xl flex flex-col md:flex-row gap-xl">
+<!-- Sidebar Filter (Mobile toggle hidden for brevity, shown as desktop sidebar) -->
+<aside class="w-full md:w-80 flex-shrink-0 flex flex-col gap-xl">
+<div class="bg-surface border border-outline-variant p-lg cut-corner">
+<h2 class="font-headline-md text-headline-md text-primary mb-md">FILTERS</h2>
+<!-- Category Section -->
+<div class="mb-xl">
+<p class="font-label-mono text-label-mono text-primary-fixed mb-sm uppercase">CATEGORY</p>
+<div class="flex flex-col gap-xs">
+<button class="flex items-center justify-between p-sm bg-primary-fixed text-on-primary-fixed rounded-none font-bold italic uppercase group">
+<span>New Drops</span>
+<span class="material-symbols-outlined" data-icon="local_fire_department">local_fire_department</span>
+</button>
+<button class="flex items-center justify-between p-sm text-on-surface-variant hover:bg-surface-container-highest transition-all group">
+<span>Best Sellers</span>
+<span class="material-symbols-outlined" data-icon="star">star</span>
+</button>
+<button class="flex items-center justify-between p-sm text-on-surface-variant hover:bg-surface-container-highest transition-all group">
+<span>Limited Edition</span>
+<span class="material-symbols-outlined" data-icon="workspace_premium">workspace_premium</span>
+</button>
+<button class="flex items-center justify-between p-sm text-on-surface-variant hover:bg-surface-container-highest transition-all group">
+<span>Accessories</span>
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+</div>
+</div>
+<!-- Flavor Filter -->
+<div class="mb-xl">
+<p class="font-label-mono text-label-mono text-primary-fixed mb-sm uppercase">FLAVOR PROFILE</p>
+<div class="grid grid-cols-1 gap-sm">
+<label class="flex items-center gap-md cursor-pointer group">
+<input class="w-5 h-5 bg-surface-container-low border-2 border-outline-variant checked:bg-primary-fixed text-primary-fixed focus:ring-primary-fixed" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface group-hover:text-primary transition-colors">Electric Lime</span>
+</label>
+<label class="flex items-center gap-md cursor-pointer group">
+<input class="w-5 h-5 bg-surface-container-low border-2 border-outline-variant checked:bg-primary-fixed text-primary-fixed focus:ring-primary-fixed" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface group-hover:text-primary transition-colors">Midnight Berry</span>
+</label>
+<label class="flex items-center gap-md cursor-pointer group">
+<input class="w-5 h-5 bg-surface-container-low border-2 border-outline-variant checked:bg-primary-fixed text-primary-fixed focus:ring-primary-fixed" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface group-hover:text-primary transition-colors">Blood Orange Gold</span>
+</label>
+<label class="flex items-center gap-md cursor-pointer group">
+<input class="w-5 h-5 bg-surface-container-low border-2 border-outline-variant checked:bg-primary-fixed text-primary-fixed focus:ring-primary-fixed" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface group-hover:text-primary transition-colors">Pure Anarchy (Unflavored)</span>
+</label>
+</div>
+</div>
+<!-- Pack Size -->
+<div class="mb-xl">
+<p class="font-label-mono text-label-mono text-primary-fixed mb-sm uppercase">PACK SIZE</p>
+<div class="grid grid-cols-2 gap-sm">
+<button class="border border-outline-variant py-sm px-md font-label-mono text-label-mono hover:border-primary-fixed hover:text-primary-fixed transition-all">6 PACK</button>
+<button class="border border-outline-variant py-sm px-md font-label-mono text-label-mono hover:border-primary-fixed hover:text-primary-fixed transition-all">12 PACK</button>
+<button class="border border-outline-variant py-sm px-md font-label-mono text-label-mono bg-primary-fixed/10 border-primary-fixed text-primary-fixed">24 PACK</button>
+<button class="border border-outline-variant py-sm px-md font-label-mono text-label-mono hover:border-primary-fixed hover:text-primary-fixed transition-all">PARTY KIT</button>
+</div>
+</div>
+<!-- Price Range -->
+<div class="mb-md">
+<p class="font-label-mono text-label-mono text-primary-fixed mb-sm uppercase">PRICE RANGE</p>
+<input class="w-full h-2 bg-surface-container-highest rounded-full appearance-none cursor-pointer accent-primary-fixed" type="range"/>
+<div class="flex justify-between mt-xs font-label-mono text-label-mono text-on-surface-variant">
+<span>$29</span>
+<span>$199</span>
+</div>
+</div>
+</div>
+<!-- VIP Promo Card -->
+<div class="bg-surface-container-highest p-lg border border-primary-fixed relative overflow-hidden group">
+<div class="absolute -right-8 -top-8 w-32 h-32 bg-primary-fixed/10 blur-3xl rounded-full"></div>
+<h3 class="font-headline-md text-headline-md text-primary-fixed italic uppercase leading-tight mb-sm">VIP LOUNGE</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md">Get early access to drops and exclusive 20% discounts.</p>
+<button class="w-full bg-primary-fixed text-on-primary-fixed py-md font-headline-md uppercase tracking-widest hover:scale-[1.02] transition-transform active:scale-95">UPGRADE TO PRO</button>
+</div>
+</aside>
+<!-- Product Grid -->
+<div class="flex-1">
+<div class="flex flex-col md:flex-row justify-between items-end mb-xl gap-md">
+<div>
+<h1 class="font-display-xl text-display-xl text-primary uppercase leading-none">THE COLLECTION</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-sm">Fuel your dominance. Shop the elite performance range.</p>
+</div>
+<div class="flex items-center gap-md">
+<span class="font-label-mono text-label-mono text-on-surface-variant">SORT BY:</span>
+<select class="bg-surface border-b-2 border-outline-variant text-primary font-label-mono focus:border-primary-fixed outline-none py-xs pr-lg uppercase cursor-pointer">
+<option>MOST WANTED</option>
+<option>NEWEST ARRIVALS</option>
+<option>PRICE: HIGH TO LOW</option>
+<option>PRICE: LOW TO HIGH</option>
+</select>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-lg">
+<!-- Product Card 1 -->
+<div class="bg-surface border border-outline-variant cut-corner overflow-hidden group transition-all duration-300 hover:border-primary-fixed">
+<div class="aspect-square relative overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A sleek, matte black canned energy supplement with a metallic gold logo of Goro da Mansão. The can is dripping with condensation, set against a dark industrial gym background with moody neon green lighting. The shot is high-contrast, professional product photography showing a sharp, aggressive fitness aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCELSGW4cXVwoPshKcocnaUZS_GApIomLrhVP1R3Iv-q4hSV0598yhhbbOtscYHMmxm16lwV-MWRdW39afcWsWoDVxPOKy2SylP9lZmZ6P7lebG_BWtAXzfVSEsknemuCSaLnz9Y0AmoVFnPy-x4beoIm6ipFLWyx88cr0kcudXxWe8pE2IeJV71hLu7v_O0LiSVHT7pvhM0uqTwpPDuDRbIv7xNUl-oEVpWHUTfX7LOBN5ArnFqcnm-CJAJs7gh4F0YHfKxLbfbE"/>
+<div class="absolute top-sm left-sm flex flex-col gap-xs">
+<span class="font-label-mono text-label-mono bg-primary-fixed/10 text-primary-fixed border border-primary-fixed px-sm py-xs uppercase">Best Seller</span>
+</div>
+</div>
+<div class="p-md">
+<h3 class="font-headline-md text-headline-md text-primary uppercase">ELECTRIC LIME</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md">High-Performance Pre-Workout / 12 Pack</p>
+<div class="flex justify-between items-center mb-md">
+<span class="font-display-xl text-headline-md text-primary-fixed">$49.99</span>
+<span class="font-label-mono text-label-mono text-on-surface-variant line-through">$59.99</span>
+</div>
+<button class="w-full bg-primary-fixed text-on-primary-fixed py-md font-headline-md uppercase tracking-widest hover:brightness-110 active:scale-95 transition-all glow-green">QUICK BUY</button>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="bg-surface border border-outline-variant cut-corner overflow-hidden group transition-all duration-300 hover:border-primary-fixed">
+<div class="aspect-square relative overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A premium 24-pack box set of performance supplements featuring aggressive carbon fiber textures and vibrant red accents. The box is partially open to reveal individual sleek cans inside. Cinematic lighting creates sharp highlights on the metallic edges against a pitch-black floor, conveying luxury and power in a nightlife-inspired fitness setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGjwiL9hilKJJfEOy6yTW58C_zvYJ2MnjniU8WbT0cOIdd36cBATtXT-i7yQIMJPPGLzQOpASsaoNU_SO6itNAZbehOfEo8itDjcNL_os_12OlKlx3QVwAbtbzfpPReUbPK-9Gy6SF-I8m9Lvm796iGNoYEwmXSbodLhZQ8Y4Z_3IeqkK3ddSlJ1zDq0H0z_puZzakzuUWgK63xGMRsZ1KEHjmd1ANJniq3oL6NPRhJ4bTlaZnZgnpqLRd6XgT7B2IdWMuvbvLu0k"/>
+<div class="absolute top-sm left-sm">
+<span class="font-label-mono text-label-mono bg-secondary-fixed/10 text-secondary border border-secondary px-sm py-xs uppercase">Elite Bundle</span>
+</div>
+</div>
+<div class="p-md">
+<h3 class="font-headline-md text-headline-md text-primary uppercase">MANSÃO PARTY KIT</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md">Ultimate Mix Pack / 24 Pack</p>
+<div class="flex justify-between items-center mb-md">
+<span class="font-display-xl text-headline-md text-primary-fixed">$89.99</span>
+</div>
+<button class="w-full bg-primary-fixed text-on-primary-fixed py-md font-headline-md uppercase tracking-widest hover:brightness-110 active:scale-95 transition-all glow-green">QUICK BUY</button>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="bg-surface border border-outline-variant cut-corner overflow-hidden group transition-all duration-300 hover:border-primary-fixed">
+<div class="aspect-square relative overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A minimalist but powerful shot of a deep purple beverage in a high-end glass shaker. The shaker has brushed metal finishes and a subtle neon glow from beneath. The atmosphere is that of a VIP lounge, dark and moody with soft smoke in the background, focusing on the luxury performance lifestyle and midnight berry theme." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsftlQb7zY0ZVSROWQv9ejTLCthIZPQaaFRkNuKqQDr5MgQJqHTgVlk2uolB_HVb1u4mqH9zTw_vtCQV5mSpfsMEn6q4rmcq5UZeSK5LtHLqIbW2Ym8NuqQzl8yYZaNDmtI2MlcvjkP4KgLzU17c9x6EG6_YlAqLzAFoBIsEgpCmI-NTKkxpyLtdE4YIW7Fg4Cwe3JtjpYbU6IBQsTyDvWNNMAPYwehpJxvRGXsO59RtXZpIPYosuombm7xJ-kkIAxDjfF_VpSb9E"/>
+<div class="absolute top-sm left-sm">
+<span class="font-label-mono text-label-mono bg-tertiary-fixed/10 text-tertiary-fixed border border-tertiary-fixed px-sm py-xs uppercase">Limited</span>
+</div>
+</div>
+<div class="p-md">
+<h3 class="font-headline-md text-headline-md text-primary uppercase">MIDNIGHT BERRY</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md">Nitrogen-Infused Recovery / 6 Pack</p>
+<div class="flex justify-between items-center mb-md">
+<span class="font-display-xl text-headline-md text-primary-fixed">$34.99</span>
+</div>
+<button class="w-full bg-primary-fixed text-on-primary-fixed py-md font-headline-md uppercase tracking-widest hover:brightness-110 active:scale-95 transition-all glow-green">QUICK BUY</button>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="bg-surface border border-outline-variant cut-corner overflow-hidden group transition-all duration-300 hover:border-primary-fixed">
+<div class="aspect-square relative overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Close-up of a high-end metal cocktail shaker with the Goro da Mansão logo engraved into the brushed steel. The shaker is surrounded by crushed ice that sparkles under cool blue and warm gold club lighting. The image emphasizes high-performance accessories for the modern fitness elite who demand prestige in every detail." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBj2iZKyoSZv-U3c6ZTFEhq3nKLRtMEj4Es3Z5yTMlk1-idAoX5CLSDjIhUwx-l4k0g14b0cAVhPGGwU2BTUxJ1BD12giKaWWjSD0-7n5RxcrtomB9NbyER5va6pwKzvOP3ZaFjpbD8VLFHV5jELTXNyHvOpl_hM9oxXxpd41ucoXh7j5YZ8ud300jyxShgSlUZrZl9EkSrb9Qiwwg2lhsPyBShblUHPlRftlPP1Vnw9Lv17mKTcXASCF3H44MeKIdmZGdVb-V2Iuo"/>
+</div>
+<div class="p-md">
+<h3 class="font-headline-md text-headline-md text-primary uppercase">SHAKER ELITE GOLD</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md">Double-Wall Insulated Steel</p>
+<div class="flex justify-between items-center mb-md">
+<span class="font-display-xl text-headline-md text-primary-fixed">$39.99</span>
+</div>
+<button class="w-full border-2 border-primary-fixed text-primary-fixed py-md font-headline-md uppercase tracking-widest hover:bg-primary-fixed hover:text-on-primary-fixed active:scale-95 transition-all">ADD TO CART</button>
+</div>
+</div>
+<!-- Product Card 5 -->
+<div class="bg-surface border border-outline-variant cut-corner overflow-hidden group transition-all duration-300 hover:border-primary-fixed">
+<div class="aspect-square relative overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="An aggressive, orange-themed energy supplement can featuring bold typography and sharp geometric patterns. The can is positioned as if on a stage, with spotlights creating long shadows and intense highlights. The color palette is dominated by deep oranges and blacks, evoking a sense of raw energy and high-intensity performance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5mAv-fbnom2An9ZJAu0ts-M53ZMKhgGuAPxQXe4GoK4w01MqrkZqFu8zJkESMysHVArSaXwYE3GGYYFkewyjPSrOBKXOpDmfBI5QcwSGB-24uEnrzRxUt0Jsh58hKA0NloU8MxDoMKj9S84eBZw0Xnkavg6j9OWOvtb7x2_1PWH07dsjnCrtdcXY8itaIOPVjU1HrzqEp3GFo_AACHN6IVQbhwOWHoAdgtXm-rd_pkO3P64GJ4Az3F0c6v9vEjFdobiD7Q9KE5XY"/>
+</div>
+<div class="p-md">
+<h3 class="font-headline-md text-headline-md text-primary uppercase">BLOOD ORANGE</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md">Amino-Acid Performance / 12 Pack</p>
+<div class="flex justify-between items-center mb-md">
+<span class="font-display-xl text-headline-md text-primary-fixed">$54.99</span>
+</div>
+<button class="w-full bg-primary-fixed text-on-primary-fixed py-md font-headline-md uppercase tracking-widest hover:brightness-110 active:scale-95 transition-all glow-green">QUICK BUY</button>
+</div>
+</div>
+<!-- Product Card 6 -->
+<div class="bg-surface border border-outline-variant cut-corner overflow-hidden group transition-all duration-300 hover:border-primary-fixed">
+<div class="aspect-square relative overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A luxurious collection of three different performance supplement cans arranged in a dynamic, overlapping layout. The cans feature distinct neon accents in green, red, and blue. The scene is set on a dark granite surface with a subtle mist or fog, creating a mysterious and high-end atmosphere suitable for an elite fitness brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCq2AkJZRXtU_iUBGSOk1RjCR9u3J2ermPT8JlUj_t7pd6Kjq5dbqFMPcURi5sA_E9Aav7iaFEPJlhEkOtWpmxKcPkjTR0LptFRrPGqU18JLKpAOAARzPKJs78YiTpY4Dctnvhiw2ngAjWwWrvssf7jIuzVsF05WodloSY7cPctns0YKXGKSJMUwkY-uq1MLjFSFO8_uSaqJNj_b-45nrR7wkzcaa1Q6n4_4r2G_dbzJKkel-hMAINL-1dwKiZccn0dd5m-HDenr-c"/>
+<div class="absolute top-sm left-sm">
+<span class="font-label-mono text-label-mono bg-primary-fixed/10 text-primary-fixed border border-primary-fixed px-sm py-xs uppercase">New Arrival</span>
+</div>
+</div>
+<div class="p-md">
+<h3 class="font-headline-md text-headline-md text-primary uppercase">TRIO PERFORMANCE</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md">Sampler Bundle / 3 Flavors</p>
+<div class="flex justify-between items-center mb-md">
+<span class="font-display-xl text-headline-md text-primary-fixed">$19.99</span>
+</div>
+<button class="w-full bg-primary-fixed text-on-primary-fixed py-md font-headline-md uppercase tracking-widest hover:brightness-110 active:scale-95 transition-all glow-green">QUICK BUY</button>
+</div>
+</div>
+</div>
+<!-- Pagination -->
+<div class="mt-xxl flex justify-center items-center gap-md">
+<button class="material-symbols-outlined text-primary-fixed hover:bg-surface-variant/20 p-md transition-all" data-icon="chevron_left">chevron_left</button>
+<div class="flex gap-sm">
+<button class="w-10 h-10 flex items-center justify-center font-label-mono text-label-mono bg-primary-fixed text-on-primary-fixed">01</button>
+<button class="w-10 h-10 flex items-center justify-center font-label-mono text-label-mono text-on-surface-variant hover:text-primary transition-colors">02</button>
+<button class="w-10 h-10 flex items-center justify-center font-label-mono text-label-mono text-on-surface-variant hover:text-primary transition-colors">03</button>
+</div>
+<button class="material-symbols-outlined text-primary-fixed hover:bg-surface-variant/20 p-md transition-all" data-icon="chevron_right">chevron_right</button>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-background dark:bg-background border-t-4 border-primary-fixed full-width mt-xxl">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-xl px-margin py-xxl max-w-7xl mx-auto">
+<div class="col-span-1 md:col-span-2">
+<div class="font-headline-lg text-headline-lg text-primary uppercase italic mb-md">GORO DA MANSÃO</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-sm">Crafted for the elite. Engineered for performance. Polished for the night. Join the movement of the modern maromba.</p>
+<div class="flex gap-md mt-lg">
+<button class="material-symbols-outlined text-on-surface-variant hover:text-primary-fixed transition-colors" data-icon="share">share</button>
+<button class="material-symbols-outlined text-on-surface-variant hover:text-primary-fixed transition-colors" data-icon="public">public</button>
+<button class="material-symbols-outlined text-on-surface-variant hover:text-primary-fixed transition-colors" data-icon="chat">chat</button>
+</div>
+</div>
+<div>
+<p class="font-label-mono text-label-mono text-primary-fixed mb-md uppercase">QUICK LINKS</p>
+<ul class="flex flex-col gap-sm">
+<li><a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary-fixed transition-colors" href="faq.html">FAQ</a></li>
+<li><a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary-fixed transition-colors" href="terms.html">TERMS</a></li>
+<li><a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary-fixed transition-colors" href="shipping.html">SHIPPING</a></li>
+<li><a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary-fixed transition-colors" href="contato.html">CONTACT</a></li>
+</ul>
+</div>
+<div>
+<p class="font-label-mono text-label-mono text-primary-fixed mb-md uppercase">STAY DOMINANT</p>
+<form class="flex flex-col gap-sm">
+<input class="bg-surface-container-low border-b-2 border-outline-variant py-sm px-xs font-label-mono text-label-mono focus:border-primary-fixed outline-none text-primary" placeholder="ENTER YOUR EMAIL" type="email"/>
+<button class="bg-primary-fixed text-on-primary-fixed py-sm font-headline-md uppercase text-sm tracking-widest hover:brightness-110 active:scale-95 transition-all">SUBSCRIBE</button>
+</form>
+</div>
+</div>
+<div class="border-t border-outline-variant/30 py-md px-margin max-w-7xl mx-auto flex justify-center">
+<p class="font-label-mono text-label-mono text-on-surface-variant text-[10px]">© 2024 GORO DA MANSÃO. FOR THE ELITE ONLY.</p>
+</div>
+</footer>
+</body></html>

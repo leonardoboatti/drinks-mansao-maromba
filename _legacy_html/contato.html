@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>JOIN THE SQUAD | GORO DA MANSÃO</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Hanken+Grotesk:wght@300;400;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>body {
+    background-color: #110d0e;
+    /* The Floor */
+    background-image: radial-gradient(circle at 2px 2px, rgba(139, 112, 117, 0.05) 1px, transparent 0);
+    background-size: 24px 24px
+    }
+.noise-overlay {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.05;
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuDx4IL_9b02UHCb1gAzScMUT57XWXuXKGqcnTpwtuzT-AWFr-aB19GFydneV28QLX44A3VwUK3lmbITCT8JS27wAHkQga5svvvZ76wVYfUOGZnPxAHpNBR40jXaLnlL2UQAaG0-9hbpV7oGfP_9beZxkyHGs8vg-f1CvsR3FQ7Sl5nOpZPIsaxHpmt5rWek9ovnCgwgg-M_W3OZ1RswtHQTvVMpqgReGhT2Xw2AiCSWQqgcRqEWWBhfr41VtutV6hsyfUl4SFM1Nxg);
+    z-index: 999
+    }
+.cut-corner {
+    clip-path: polygon(0 0, calc(100% - 20px) 0, 100% 20px, 100% 100%, 0 100%)
+    }
+.glow-green:focus-within {
+    box-shadow: 0 0 15px rgba(0, 152, 54, 0.3)
+    }</style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "tertiary-fixed": "#81fc8c",
+                      "inverse-on-surface": "#402b2f",
+                      "primary-container": "#ff4c87",
+                      "on-primary": "#66002b",
+                      "inverse-primary": "#bb0055",
+                      "surface-dim": "#1f0e12",
+                      "surface-container-highest": "#442f33",
+                      "surface-container-high": "#392429",
+                      "surface-tint": "#ffb1c2",
+                      "secondary-container": "#8f033f",
+                      "primary-fixed": "#ffd9df",
+                      "background": "#1f0e12",
+                      "secondary-fixed-dim": "#ffb1c2",
+                      "on-secondary-fixed": "#3f0018",
+                      "on-primary-fixed-variant": "#8f003f",
+                      "on-secondary-fixed-variant": "#8f033f",
+                      "on-tertiary-container": "#00320c",
+                      "on-tertiary": "#00390f",
+                      "on-surface": "#fcdae0",
+                      "surface-container-low": "#29161b",
+                      "primary-fixed-dim": "#ffb1c2",
+                      "surface-container-lowest": "#1a090d",
+                      "outline-variant": "#5c3f45",
+                      "tertiary-container": "#22a642",
+                      "surface-variant": "#442f33",
+                      "surface-bright": "#493338",
+                      "tertiary": "#64df73",
+                      "on-tertiary-fixed": "#002106",
+                      "tertiary-fixed-dim": "#64df73",
+                      "surface-container": "#2d1a1f",
+                      "outline": "#ac878e",
+                      "on-tertiary-fixed-variant": "#00531a",
+                      "secondary": "#ffb1c2",
+                      "primary": "#ffb1c2",
+                      "on-surface-variant": "#e5bcc4",
+                      "on-secondary": "#66002b",
+                      "inverse-surface": "#fcdae0",
+                      "on-primary-fixed": "#3f0018",
+                      "secondary-fixed": "#ffd9df",
+                      "on-primary-container": "#590025",
+                      "on-error-container": "#ffdad6",
+                      "error": "#ffb4ab",
+                      "error-container": "#93000a",
+                      "surface": "#1f0e12",
+                      "on-secondary-container": "#ff96af",
+                      "on-error": "#690005",
+                      "on-background": "#fcdae0"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "margin": "24px",
+                      "lg": "24px",
+                      "xl": "40px",
+                      "gutter": "20px",
+                      "xs": "4px",
+                      "md": "16px",
+                      "xxl": "80px",
+                      "sm": "8px",
+                      "unit": "4px"
+              },
+              "fontFamily": {
+                      "headline-md": ["Anton"],
+                      "display-xl": ["Anton"],
+                      "body-md": ["Hanken Grotesk"],
+                      "body-lg": ["Hanken Grotesk"],
+                      "label-mono": ["Space Mono"],
+                      "headline-lg": ["Anton"]
+              },
+              "fontSize": {
+                      "headline-md": ["32px", {"lineHeight": "110%", "letterSpacing": "0.04em", "fontWeight": "400"}],
+                      "display-xl": ["80px", {"lineHeight": "100%", "letterSpacing": "0.02em", "fontWeight": "400"}],
+                      "body-md": ["16px", {"lineHeight": "160%", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                      "body-lg": ["18px", {"lineHeight": "160%", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                      "label-mono": ["12px", {"lineHeight": "100%", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                      "headline-lg": ["48px", {"lineHeight": "110%", "letterSpacing": "0.04em", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface selection:bg-tertiary selection:text-on-tertiary min-h-screen flex flex-col">
+<div class="noise-overlay"></div>
+<!-- Header Navigation (Simplified for Transactional Screen) -->
+<header class="fixed top-0 w-full z-50 bg-background/80 backdrop-blur-md border-b border-outline-variant/30">
+<div class="flex justify-between items-center px-margin h-20 max-w-7xl mx-auto">
+<div class="text-headline-md font-headline-md uppercase tracking-tighter text-primary">
+                GORO DA MANSÃO
+            </div>
+<a class="text-label-mono font-label-mono text-outline hover:text-primary transition-colors flex items-center gap-2" href="#">
+<span class="material-symbols-outlined text-[20px]">help_outline</span>
+                SUPPORT
+            </a>
+</div>
+</header>
+<!-- Main Registration Section -->
+<main class="flex-grow flex items-center justify-center pt-32 pb-xxl px-margin">
+<div class="max-w-6xl w-full grid md:grid-cols-2 gap-xl items-center">
+<!-- Visual Brand Column -->
+<div class="hidden md:block relative">
+<div class="absolute -inset-4 bg-tertiary/10 blur-3xl rounded-full"></div>
+<div class="relative z-10 space-y-md">
+<h1 class="font-display-xl text-display-xl text-primary leading-none uppercase">
+                        FORGE<br/>YOUR<br/><span class="text-tertiary">LEGACY</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-md">
+                        Join the elite squad. Gain access to the stash, the radar, and the vault. This isn't just fitness—it's high-performance prestige.
+                    </p>
+<div class="pt-md flex gap-gutter">
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md text-tertiary">15K+</span>
+<span class="font-label-mono text-label-mono text-outline">MEMBERS</span>
+</div>
+<div class="w-px h-12 bg-outline-variant/30"></div>
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md text-tertiary">001</span>
+<span class="font-label-mono text-label-mono text-outline">PRIORITY</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Registration Form Card -->
+<div class="w-full max-w-md mx-auto">
+<div class="bg-surface-container-low border border-outline-variant/30 p-xl cut-corner relative overflow-hidden">
+<div class="absolute top-0 left-0 w-2 h-full bg-tertiary"></div>
+<div class="mb-xl">
+<h2 class="font-headline-lg text-headline-lg text-on-surface uppercase tracking-tight">JOIN THE SQUAD</h2>
+<div class="flex items-center gap-2 mt-2">
+<span class="h-[2px] w-8 bg-tertiary"></span>
+<span class="font-label-mono text-label-mono text-tertiary uppercase tracking-widest">PHASE 01: ONBOARDING</span>
+</div>
+</div>
+<form class="space-y-lg">
+<div class="space-y-xs group">
+<label class="font-label-mono text-label-mono text-outline group-focus-within:text-tertiary transition-colors">FULL NAME</label>
+<input class="w-full bg-transparent border-b-2 border-outline-variant py-3 px-0 font-headline-md text-on-surface placeholder:text-outline-variant/50 focus:outline-none focus:border-tertiary transition-all focus:ring-0" placeholder="EX: VICTOR BRUNO" type="text"/>
+</div>
+<div class="space-y-xs group">
+<label class="font-label-mono text-label-mono text-outline group-focus-within:text-tertiary transition-colors">EMAIL</label>
+<input class="w-full bg-transparent border-b-2 border-outline-variant py-3 px-0 font-headline-md text-on-surface placeholder:text-outline-variant/50 focus:outline-none focus:border-tertiary transition-all focus:ring-0" placeholder="SQUAD@GOROMANSAO.COM" type="email"/>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-lg">
+<div class="space-y-xs group">
+<label class="font-label-mono text-label-mono text-outline group-focus-within:text-tertiary transition-colors">PASSWORD</label>
+<input class="w-full bg-transparent border-b-2 border-outline-variant py-3 px-0 font-headline-md text-on-surface placeholder:text-outline-variant/50 focus:outline-none focus:border-tertiary transition-all focus:ring-0" placeholder="••••••••" type="password"/>
+</div>
+<div class="space-y-xs group">
+<label class="font-label-mono text-label-mono text-outline group-focus-within:text-tertiary transition-colors">CONFIRM</label>
+<input class="w-full bg-transparent border-b-2 border-outline-variant py-3 px-0 font-headline-md text-on-surface placeholder:text-outline-variant/50 focus:outline-none focus:border-tertiary transition-all focus:ring-0" placeholder="••••••••" type="password"/>
+</div>
+</div>
+<div class="flex items-center gap-3 pt-4">
+<div class="relative flex items-center">
+<input class="w-5 h-5 bg-transparent border-2 border-outline text-tertiary rounded-none focus:ring-tertiary focus:ring-offset-background" id="terms" type="checkbox"/>
+</div>
+<label class="font-label-mono text-label-mono text-on-surface-variant cursor-pointer hover:text-on-surface transition-colors" for="terms">
+                                I ACCEPT THE <span class="text-tertiary underline">ELITE TERMS</span>
+</label>
+</div>
+<button class="w-full bg-tertiary text-on-tertiary font-display-xl text-headline-md py-4 hover:brightness-110 active:scale-[0.98] transition-all uppercase mt-xl shadow-[0_0_20px_rgba(0,152,54,0.3)]" type="submit">
+                            REGISTER
+                        </button>
+</form>
+<div class="mt-xl flex flex-col items-center gap-md">
+<div class="w-full h-px bg-outline-variant/30"></div>
+<p class="font-label-mono text-label-mono text-outline">
+                            ALREADY ACTIVATED? 
+                            <a class="text-tertiary hover:underline ml-2" href="#">SIGN IN</a>
+</p>
+</div>
+</div>
+<!-- Strategic Accents -->
+<div class="mt-lg flex justify-between px-md">
+<div class="flex gap-2">
+<div class="w-3 h-3 bg-tertiary/40"></div>
+<div class="w-3 h-3 bg-tertiary/20"></div>
+<div class="w-3 h-3 bg-tertiary/10"></div>
+</div>
+<span class="font-label-mono text-[10px] text-outline-variant">ENCRYPTED_CONNECTION_SECURED</span>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer Component -->
+<footer class="w-full bg-surface-dim border-t border-outline-variant/20 py-xl px-margin flex flex-col items-center gap-md">
+<div class="text-primary font-headline-md uppercase tracking-widest text-center">
+            GORO DA MANSÃO | ELITE PERFORMANCE
+        </div>
+<div class="flex flex-wrap justify-center gap-lg">
+<a class="font-label-mono text-label-mono text-outline hover:text-tertiary transition-colors" href="#">PRIVACY</a>
+<a class="font-label-mono text-label-mono text-outline hover:text-tertiary transition-colors" href="terms.html">TERMS</a>
+<a class="font-label-mono text-label-mono text-outline hover:text-tertiary transition-colors" href="#">UNSUBSCRIBE</a>
+</div>
+<div class="font-label-mono text-[10px] text-outline-variant mt-md">
+            © 2024 GORO DA MANSÃO | ALL RIGHTS RESERVED
+        </div>
+</footer>
+<!-- Background Decorative Image (Subtle) -->
+<div class="fixed bottom-0 right-0 -z-10 opacity-20 pointer-events-none w-1/3">
+<img alt="High performance gym background" class="grayscale" data-alt="A high-contrast, black and white photograph of a premium, gritty warehouse gym at night. Intense overhead cinematic lighting creates deep shadows and highlights polished brushed metal plates and carbon fiber equipment. The atmosphere is aggressive, elite, and exclusive, reflecting a high-performance bodybuilding subculture. The overall mood is dark and tactical with a focus on raw strength." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRx0i-pM1hGS21y-wjGRaieEEs_GRLDho-GS_8gLuGQb4l1J8qYLpJCjy7rwN8CguJaaw1YN1Rloi1irxNj8dO6KmGZPW7Kt0fS5tr2jhlSkcf77NkTpKVRljCFei2Bd1JPQozwer2AyU09JU4wQfiBUCxZuXAwMl5zXUVB74nppTgbyLGvyDRNU5dMnhFgViUOSR6o7mAV-tbWTPbtz2Jzy4pK0vITOZ8bmjI7_42HCo6qW_Weqg9d21_a5GcZxMEsDjLlMtaOZ8"/>
+</div>
+</body></html>

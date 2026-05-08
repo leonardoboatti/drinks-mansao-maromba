@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Hanken+Grotesk:wght@400;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">tailwind.config = {darkMode: "class", theme: {extend: {colors: {outline: "#ac878e", "on-primary-fixed-variant": "#8f003f", "tertiary-container": "#22a642", "tertiary-fixed": "#81fc8c", "secondary-fixed": "#ffd9df", "tertiary-fixed-dim": "#64df73", "surface-container-lowest": "#1a090d", "on-tertiary-fixed": "#002106", "surface-variant": "#442f33", "on-surface-variant": "#e5bcc4", primary: "#ffb1c2", "on-secondary-fixed": "#3f0018", background: "#1f0e12", tertiary: "#64df73", "inverse-surface": "#fcdae0", "on-background": "#fcdae0", "on-error-container": "#ffdad6", error: "#ffb4ab", "surface-bright": "#493338", "on-primary": "#66002b", "secondary-container": "#8f033f", secondary: "#ffb1c2", "on-secondary-container": "#ff96af", surface: "#1f0e12", "surface-tint": "#ffb1c2", "surface-container-high": "#392429", "on-secondary-fixed-variant": "#8f033f", "on-surface": "#fcdae0", "surface-container": "#2d1a1f", "surface-container-highest": "#442f33", "on-tertiary-container": "#00320c", "on-error": "#690005", "on-primary-container": "#590025", "surface-container-low": "#29161b", "surface-dim": "#1f0e12", "primary-container": "#ff4c87", "primary-fixed": "#ffd9df", "primary-fixed-dim": "#ffb1c2", "on-tertiary-fixed-variant": "#00531a", "error-container": "#93000a", "on-primary-fixed": "#3f0018", "inverse-primary": "#bb0055", "secondary-fixed-dim": "#ffb1c2", "on-tertiary": "#00390f", "on-secondary": "#66002b", "outline-variant": "#5c3f45", "inverse-on-surface": "#402b2f"}, borderRadius: {DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px"}, spacing: {xs: "4px", lg: "24px", unit: "4px", md: "16px", xxl: "80px", margin: "24px", gutter: "20px", xl: "40px", sm: "8px"}, fontFamily: {"headline-lg": ["Anton"], "body-md": ["Hanken Grotesk"], "body-lg": ["Hanken Grotesk"], "headline-md": ["Anton"], "label-mono": ["Space Mono"], "display-xl": ["Anton"]}, fontSize: {"headline-lg": ["48px", {lineHeight: "110%", letterSpacing: "0.04em", fontWeight: "400"}], "body-md": ["16px", {lineHeight: "160%", letterSpacing: "0.01em", fontWeight: "400"}], "body-lg": ["18px", {lineHeight: "160%", letterSpacing: "0.01em", fontWeight: "400"}], "headline-md": ["32px", {lineHeight: "110%", letterSpacing: "0.04em", fontWeight: "400"}], "label-mono": ["12px", {lineHeight: "100%", letterSpacing: "0.1em", fontWeight: "700"}], "display-xl": ["80px", {lineHeight: "100%", letterSpacing: "0.02em", fontWeight: "400"}]}}}};</script>
+<style>
+        .noise-overlay {
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            opacity: 0.05;
+            pointer-events: none;
+        }
+        .cut-corner {
+            clip-path: polygon(0 0, calc(100% - 20px) 0, 100% 20px, 100% 100%, 0 100%);
+        }
+        .glow-green:hover {
+            box-shadow: 0 0 15px rgba(204, 255, 0, 0.4);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen relative">
+<div class="noise-overlay fixed inset-0 z-[100]"></div>
+<!-- TopNavBar -->
+<header class="bg-background/80 dark:bg-background/80 backdrop-blur-md border-b border-outline-variant dark:border-outline-variant docked full-width top-0 sticky z-50">
+<nav class="flex justify-between items-center w-full px-margin py-md max-w-7xl mx-auto">
+<a href="index.html"><a href="index.html"><div class="font-headline-md text-headline-md tracking-tighter uppercase text-primary dark:text-primary">GORO DA MANSÃO</div></a></a>
+<div class="hidden md:flex items-center gap-xl">
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary transition-colors" href="colecao.html">SHOP</a>
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary transition-colors" href="sobre.html">STORY</a>
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary transition-colors" href="mixology.html">MIXOLOGY</a>
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary transition-colors" href="vip.html">VIP</a>
+</div>
+<div class="flex items-center gap-md">
+<button class="p-sm hover:bg-surface-variant/20 transition-all duration-300 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="shopping_cart">shopping_cart</span>
+</button>
+<button class="p-sm hover:bg-surface-variant/20 transition-all duration-300 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="person">person</span>
+</button>
+</div>
+</nav>
+</header>
+<main class="max-w-7xl mx-auto px-margin py-xxl">
+<div class="mb-xl">
+<h1 class="font-headline-lg text-headline-lg uppercase italic text-primary">YOUR ARSENAL</h1>
+<p class="font-label-mono text-label-mono text-primary-fixed uppercase tracking-widest">3 Items Ready for Battle</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-xl items-start">
+<!-- Item List -->
+<div class="lg:col-span-8 space-y-md">
+<!-- Item 1 -->
+<div class="bg-surface-container-low border border-outline-variant p-md flex flex-col md:flex-row gap-lg items-center cut-corner group transition-all duration-300 hover:border-primary-fixed">
+<div class="w-full md:w-32 h-32 bg-surface-container-highest shrink-0 overflow-hidden relative">
+<img alt="Pre-Workout Black Edition" class="w-full h-full object-cover" data-alt="A premium, matte black supplement canister with neon green accents positioned in a high-contrast, moody gym setting. The lighting is sharp, highlighting the brushed metal texture and aggressive typography on the label. The overall aesthetic is elite, powerful, and modern, fitting for a luxury fitness brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA64HDVqziikgSI-JsfN-eLwcVzyVw1foxU_mqUu-IqRQej5chwVM4zhBmBd6iSNJDfx3QlCsz3JNDTUGl4Q3pdF8NlzOjv0Bo9Z4uGlj0nRbBGIJYX12dqptDnUfb_wrxosOZVFFOhtrcO_IpVbEOzqkkuQQa85S4Rbh-dHN9vYoB6Gbv-WiWH31mcyzzlNpvtuIYHhlx_DXRsXxBC3nOPU7lwIoK6iRaDoUTm6WfDuEWbTRyAYRjR9gyZ_uju9PSl5uYOfXXda0A"/>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start">
+<div>
+<span class="font-label-mono text-[10px] text-primary-fixed border border-primary-fixed px-xs mb-xs inline-block uppercase">Bestseller</span>
+<h3 class="font-headline-md text-headline-md uppercase text-primary leading-none">PRE-WORKOUT BLACK EDITION</h3>
+<p class="font-body-md text-on-surface-variant">FLAVOR: VENOM LIME</p>
+</div>
+<p class="font-headline-md text-headline-md text-primary">$59.00</p>
+</div>
+<div class="flex justify-between items-center mt-lg">
+<div class="flex items-center border border-outline-variant">
+<button class="px-md py-sm hover:bg-surface-variant transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="remove">remove</span>
+</button>
+<span class="px-md font-label-mono text-body-md text-primary">01</span>
+<button class="px-md py-sm hover:bg-surface-variant transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="add">add</span>
+</button>
+</div>
+<button class="text-on-surface-variant hover:text-secondary-fixed transition-colors flex items-center gap-xs">
+<span class="material-symbols-outlined text-sm" data-icon="delete">delete</span>
+<span class="font-label-mono text-label-mono">REMOVE</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="bg-surface-container-low border border-outline-variant p-md flex flex-col md:flex-row gap-lg items-center cut-corner group transition-all duration-300 hover:border-primary-fixed">
+<div class="w-full md:w-32 h-32 bg-surface-container-highest shrink-0 overflow-hidden relative">
+<img alt="Titanium Shaker Bottle" class="w-full h-full object-cover" data-alt="A sleek, brushed titanium fitness shaker bottle with a heavy-duty cap, resting on a carbon fiber surface. The background features blurred gym equipment and low, dramatic neon lighting. The visual style is industrial and high-performance, emphasizing durability and prestige." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAI9KYAJSWMDn4ych7m6T6LTRx27jAp3MPesesgZjRsQbbtXV9cqn5WwiWZRD7U9eRlpisp1wpv00eCCc0Ty8TMJlcQBeXliA1IUVooCQciGXA5WKfU4eXMQb-_uFFGR5Ho_izRydnFUyeIEqn_9BXdczzID7D6_Fv0tJNxHQzbPNJTuCYJLk1lWK2avtS_n6ClIiGkYKWZi8qtQQYaGwQzOjOQ6qIJxeNYj-bjUiNG0NGel1NE6sC59ylDiWU_fVU0aCYs1DMBi_Y"/>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start">
+<div>
+<span class="font-label-mono text-[10px] text-on-secondary-container border border-on-secondary-container px-xs mb-xs inline-block uppercase">Limited</span>
+<h3 class="font-headline-md text-headline-md uppercase text-primary leading-none">TITANIUM SHAKER BOTTLE</h3>
+<p class="font-body-md text-on-surface-variant">COLOR: OBSIDIAN</p>
+</div>
+<p class="font-headline-md text-headline-md text-primary">$35.00</p>
+</div>
+<div class="flex justify-between items-center mt-lg">
+<div class="flex items-center border border-outline-variant">
+<button class="px-md py-sm hover:bg-surface-variant transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="remove">remove</span>
+</button>
+<span class="px-md font-label-mono text-body-md text-primary">02</span>
+<button class="px-md py-sm hover:bg-surface-variant transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="add">add</span>
+</button>
+</div>
+<button class="text-on-surface-variant hover:text-secondary-fixed transition-colors flex items-center gap-xs">
+<span class="material-symbols-outlined text-sm" data-icon="delete">delete</span>
+<span class="font-label-mono text-label-mono">REMOVE</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Empty State Prompt or Item 3 could go here -->
+</div>
+<!-- Summary Column -->
+<div class="lg:col-span-4 space-y-lg sticky top-32">
+<div class="bg-surface border-2 border-outline-variant p-xl">
+<h2 class="font-headline-md text-headline-md uppercase text-primary mb-xl">MISSION SUMMARY</h2>
+<div class="space-y-md border-b border-outline-variant pb-xl mb-xl">
+<div class="flex justify-between">
+<span class="font-label-mono text-label-mono text-on-surface-variant">SUBTOTAL</span>
+<span class="font-label-mono text-body-md text-primary">$129.00</span>
+</div>
+<div class="flex justify-between">
+<span class="font-label-mono text-label-mono text-on-surface-variant">SHIPPING (EST)</span>
+<span class="font-label-mono text-body-md text-primary-fixed">FREE</span>
+</div>
+<div class="flex justify-between">
+<span class="font-label-mono text-label-mono text-on-surface-variant">VAT / TAXES</span>
+<span class="font-label-mono text-body-md text-primary">$12.90</span>
+</div>
+</div>
+<div class="mb-xl">
+<label class="font-label-mono text-label-mono text-on-surface-variant uppercase mb-xs block">PROMO CODE</label>
+<div class="flex gap-sm">
+<input class="bg-surface-container border-b-2 border-outline-variant focus:border-primary-fixed focus:ring-0 text-primary font-label-mono w-full px-md py-sm transition-all" placeholder="ENTER CODE" type="text"/>
+<button class="bg-surface-container-highest border border-outline-variant px-lg font-label-mono text-label-mono hover:bg-primary-fixed hover:text-background transition-all uppercase">APPLY</button>
+</div>
+</div>
+<div class="flex justify-between items-end mb-xl">
+<span class="font-headline-md text-headline-md uppercase text-primary">TOTAL</span>
+<span class="font-display-xl text-[40px] text-primary-fixed leading-none">$141.90</span>
+</div>
+<button class="w-full bg-primary-fixed text-on-primary-fixed font-headline-md text-headline-md py-lg uppercase tracking-wider hover:bg-primary-fixed-dim active:scale-95 transition-all glow-green">
+                        PROCEED TO CHECKOUT
+                    </button>
+<div class="mt-lg flex items-center justify-center gap-md text-on-surface-variant">
+<span class="material-symbols-outlined text-sm" data-icon="lock">lock</span>
+<span class="font-label-mono text-[10px] uppercase tracking-tighter">SECURE ENCRYPTED TRANSACTION</span>
+</div>
+</div>
+<!-- Extra Value Add -->
+<div class="bg-primary-fixed/5 border border-primary-fixed/20 p-md flex gap-md items-center">
+<span class="material-symbols-outlined text-primary-fixed" data-icon="workspace_premium" data-weight="fill">workspace_premium</span>
+<div>
+<p class="font-label-mono text-label-mono text-primary-fixed font-bold">VIP STATUS PENDING</p>
+<p class="font-body-md text-on-surface-variant text-[14px]">You're $21.00 away from unlocking Elite Performance rewards.</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-background border-t-4 border-primary-fixed mt-xxl">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-xl px-margin py-xxl max-w-7xl mx-auto">
+<div class="md:col-span-1">
+<div class="font-headline-lg text-headline-lg text-primary uppercase italic mb-md">GORO DA MANSÃO</div>
+<p class="font-body-md text-on-surface-variant">The definitive destination for the fitness elite. Intensity in the gym, prestige in the club.</p>
+</div>
+<div class="flex flex-col gap-sm">
+<h4 class="font-label-mono text-primary-fixed uppercase mb-sm">RESOURCES</h4>
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary-fixed transition-colors" href="faq.html">FAQ</a>
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary-fixed transition-colors" href="terms.html">TERMS</a>
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary-fixed transition-colors" href="shipping.html">SHIPPING</a>
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary-fixed transition-colors" href="contato.html">CONTACT</a>
+</div>
+<div class="flex flex-col gap-sm">
+<h4 class="font-label-mono text-primary-fixed uppercase mb-sm">CONNECT</h4>
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary-fixed transition-colors" href="#">INSTAGRAM</a>
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary-fixed transition-colors" href="#">TIKTOK</a>
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary-fixed transition-colors" href="#">YOUTUBE</a>
+</div>
+<div class="md:col-span-1">
+<p class="font-label-mono text-label-mono text-on-surface-variant">© 2024 GORO DA MANSÃO. FOR THE ELITE ONLY.</p>
+<div class="flex gap-md mt-lg">
+<span class="material-symbols-outlined opacity-50" data-icon="credit_card">credit_card</span>
+<span class="material-symbols-outlined opacity-50" data-icon="account_balance_wallet">account_balance_wallet</span>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

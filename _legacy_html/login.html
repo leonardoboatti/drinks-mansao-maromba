@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>GORO DA MANSÃO | ELITE ACCESS</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Hanken+Grotesk:wght@400;700&amp;family=Space+Mono:wght@400;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "tertiary-fixed": "#81fc8c",
+                      "inverse-on-surface": "#402b2f",
+                      "primary-container": "#ff4c87",
+                      "on-primary": "#66002b",
+                      "inverse-primary": "#bb0055",
+                      "surface-dim": "#1f0e12",
+                      "surface-container-highest": "#442f33",
+                      "surface-container-high": "#392429",
+                      "surface-tint": "#ffb1c2",
+                      "secondary-container": "#8f033f",
+                      "primary-fixed": "#ffd9df",
+                      "background": "#1f0e12",
+                      "secondary-fixed-dim": "#ffb1c2",
+                      "on-secondary-fixed": "#3f0018",
+                      "on-primary-fixed-variant": "#8f003f",
+                      "on-secondary-fixed-variant": "#8f033f",
+                      "on-tertiary-container": "#00320c",
+                      "on-tertiary": "#00390f",
+                      "on-surface": "#fcdae0",
+                      "surface-container-low": "#29161b",
+                      "primary-fixed-dim": "#ffb1c2",
+                      "surface-container-lowest": "#1a090d",
+                      "outline-variant": "#5c3f45",
+                      "tertiary-container": "#22a642",
+                      "surface-variant": "#442f33",
+                      "surface-bright": "#493338",
+                      "tertiary": "#64df73",
+                      "on-tertiary-fixed": "#002106",
+                      "tertiary-fixed-dim": "#64df73",
+                      "surface-container": "#2d1a1f",
+                      "outline": "#ac878e",
+                      "on-tertiary-fixed-variant": "#00531a",
+                      "secondary": "#ffb1c2",
+                      "primary": "#ffb1c2",
+                      "on-surface-variant": "#e5bcc4",
+                      "on-secondary": "#66002b",
+                      "inverse-surface": "#fcdae0",
+                      "on-primary-fixed": "#3f0018",
+                      "secondary-fixed": "#ffd9df",
+                      "on-primary-container": "#590025",
+                      "on-error-container": "#ffdad6",
+                      "error": "#ffb4ab",
+                      "error-container": "#93000a",
+                      "surface": "#1f0e12",
+                      "on-secondary-container": "#ff96af",
+                      "on-error": "#690005",
+                      "on-background": "#fcdae0"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "margin": "24px",
+                      "lg": "24px",
+                      "xl": "40px",
+                      "gutter": "20px",
+                      "xs": "4px",
+                      "md": "16px",
+                      "xxl": "80px",
+                      "sm": "8px",
+                      "unit": "4px"
+              },
+              "fontFamily": {
+                      "headline-md": ["Anton"],
+                      "display-xl": ["Anton"],
+                      "body-md": ["Hanken Grotesk"],
+                      "body-lg": ["Hanken Grotesk"],
+                      "label-mono": ["Space Mono"],
+                      "headline-lg": ["Anton"]
+              },
+              "fontSize": {
+                      "headline-md": ["32px", {"lineHeight": "110%", "letterSpacing": "0.04em", "fontWeight": "400"}],
+                      "display-xl": ["80px", {"lineHeight": "100%", "letterSpacing": "0.02em", "fontWeight": "400"}],
+                      "body-md": ["16px", {"lineHeight": "160%", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                      "body-lg": ["18px", {"lineHeight": "160%", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                      "label-mono": ["12px", {"lineHeight": "100%", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                      "headline-lg": ["48px", {"lineHeight": "110%", "letterSpacing": "0.04em", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .noise-overlay {
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            opacity: 0.05;
+        }
+        .carbon-texture {
+            background: linear-gradient(45deg, #110d0e 25%, transparent 25%) -10px 0,
+                        linear-gradient(-45deg, #110d0e 25%, transparent 25%) -10px 0,
+                        linear-gradient(45deg, transparent 75%, #110d0e 75%),
+                        linear-gradient(-45deg, transparent 75%, #110d0e 75%);
+            background-size: 20px 20px;
+            background-color: #1a090d;
+        }
+        .cut-corner {
+            clip-path: polygon(0 0, calc(100% - 20px) 0, 100% 20px, 100% 100%, 0 100%);
+        }
+        .glow-magenta {
+            box-shadow: 0 0 20px rgba(252, 0, 117, 0.2);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen relative overflow-x-hidden font-body-md">
+<!-- Noise Layer -->
+<div class="fixed inset-0 pointer-events-none noise-overlay z-0"></div>
+<!-- Background Image with Texture -->
+<div class="fixed inset-0 z-[-1]">
+<img class="w-full h-full object-cover opacity-30 grayscale brightness-50" data-alt="A cinematic, low-angle shot of a high-end luxury warehouse gym with dramatic neon magenta and deep green circuit lighting. The equipment is made of brushed black metal and carbon fiber textures, reflecting the vibrant ambient glow. The environment feels exclusive, aggressive, and industrial, with high-performance aesthetics and deep shadows that evoke a high-end nightlife vibe. Professional cinematic photography style with high contrast." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIOqrhstEdteewg3UCgzAR6LDW9P9Ls7b3h5Rp_l6H9_BFD92mLD4sL-LWdZM1-G28u8VvCBLMECzfkfKQgRwbkC7u_IE5wKWhpGqqNJHLgrFFAmrPk5nGoOCr3lGVfJtugZgLtHXaTRTRdw8Q-5ynEeoG8AhoO-vthDBrsoS2-4TL70jBYL2I2HjpBe8TZ2-wdk06DNQ2jMDa_N6wbK-le2A1Yeo8HkJNAayRQ0-r9yYCQrXyoKT8UjmPhK7nI2zfgFet4Iyh8U0"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent"></div>
+</div>
+<!-- Shared TopAppBar (Login Variant: Simplified) -->
+<header class="fixed top-0 w-full z-50 flex justify-center items-center h-20 px-margin border-b 1px border-outline-variant/30 bg-background/50 backdrop-blur-md">
+<h1 class="text-headline-lg font-headline-lg uppercase tracking-tighter text-primary">GORO DA MANSÃO</h1>
+</header>
+<main class="flex items-center justify-center min-h-screen pt-24 pb-12 px-margin relative z-10">
+<div class="w-full max-w-md">
+<!-- Login Card Container -->
+<div class="bg-surface-container-lowest/90 backdrop-blur-xl border border-outline-variant/30 p-xl cut-corner relative">
+<!-- Branding Header -->
+<div class="mb-xxl text-center">
+<h2 class="text-display-xl font-display-xl uppercase text-on-surface mb-xs leading-none">ELITE ACCESS</h2>
+<div class="h-1 w-12 bg-primary mx-auto"></div>
+</div>
+<!-- Form Section -->
+<form class="flex flex-col gap-lg">
+<!-- Email Field -->
+<div class="group">
+<label class="block text-label-mono font-label-mono text-outline mb-sm tracking-widest">EMAIL</label>
+<div class="relative">
+<input class="w-full bg-surface-container-high/50 border-b-2 border-outline-variant focus:border-primary text-on-surface p-md outline-none transition-all focus:bg-primary-container/5 placeholder:text-outline-variant font-label-mono" placeholder="OPERATOR@ELITE.PRO" type="email"/>
+<div class="absolute bottom-0 left-0 w-0 h-[2px] bg-primary transition-all duration-300 group-focus-within:w-full glow-magenta"></div>
+</div>
+</div>
+<!-- Password Field -->
+<div class="group">
+<label class="block text-label-mono font-label-mono text-outline mb-sm tracking-widest">PASSWORD</label>
+<div class="relative">
+<input class="w-full bg-surface-container-high/50 border-b-2 border-outline-variant focus:border-primary text-on-surface p-md outline-none transition-all focus:bg-primary-container/5 placeholder:text-outline-variant font-label-mono" placeholder="••••••••" type="password"/>
+<div class="absolute bottom-0 left-0 w-0 h-[2px] bg-primary transition-all duration-300 group-focus-within:w-full glow-magenta"></div>
+</div>
+</div>
+<!-- CTA Button -->
+<div class="mt-md">
+<button class="w-full bg-tertiary-container hover:bg-tertiary text-on-tertiary-container font-headline-md text-headline-md py-lg uppercase transition-all duration-200 transform active:scale-95 shadow-[0_0_15px_rgba(34,166,66,0.3)]" type="submit">
+                            SIGN IN
+                        </button>
+</div>
+<!-- Secondary Options -->
+<div class="flex justify-between items-center mt-md">
+<a class="text-label-mono font-label-mono text-outline hover:text-primary transition-colors" href="#">FORGOT KEY?</a>
+<div class="flex items-center gap-xs">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span>
+<span class="text-label-mono font-label-mono text-tertiary uppercase">Status: Online</span>
+</div>
+</div>
+</form>
+</div>
+<!-- Bottom Navigation Link (Standalone for focus) -->
+<div class="mt-xl text-center flex flex-col gap-md">
+<p class="text-label-mono font-label-mono text-outline uppercase tracking-widest">NOT YET ELITE?</p>
+<a class="group inline-flex items-center justify-center gap-sm" href="#">
+<span class="text-headline-md font-headline-md text-on-surface group-hover:text-primary transition-colors uppercase">JOIN THE SQUAD</span>
+<span class="material-symbols-outlined text-primary group-hover:translate-x-2 transition-transform">arrow_forward</span>
+</a>
+<div class="mt-md">
+<a class="text-label-mono font-label-mono text-outline-variant border-b border-outline-variant/30 hover:text-outline transition-colors uppercase" href="#">CREATE ACCOUNT</a>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer Component (Mapped from JSON) -->
+<footer class="w-full bg-surface-dim border-t border-outline-variant/20 py-xl px-margin flex flex-col items-center gap-md">
+<div class="text-primary font-headline-md text-headline-md uppercase">GORO DA MANSÃO</div>
+<div class="flex flex-wrap justify-center gap-lg">
+<a class="text-label-mono font-label-mono text-outline hover:text-tertiary-fixed-dim transition-colors uppercase" href="#">PRIVACY</a>
+<a class="text-label-mono font-label-mono text-outline hover:text-tertiary-fixed-dim transition-colors uppercase" href="terms.html">TERMS</a>
+<a class="text-label-mono font-label-mono text-outline hover:text-tertiary-fixed-dim transition-colors uppercase" href="#">UNSUBSCRIBE</a>
+</div>
+<div class="text-label-mono font-label-mono text-tertiary uppercase mt-sm">
+            © 2024 GORO DA MANSÃO | ELITE PERFORMANCE
+        </div>
+</footer>
+<!-- Decorative Elements for Aggressive Aesthetic -->
+<div class="fixed top-1/4 -right-12 w-64 h-64 bg-primary/5 rounded-full blur-[100px] pointer-events-none"></div>
+<div class="fixed bottom-1/4 -left-12 w-64 h-64 bg-tertiary/5 rounded-full blur-[100px] pointer-events-none"></div>
+</body></html>

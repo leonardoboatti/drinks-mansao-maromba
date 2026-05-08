@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Legal Protocols | GORO DA MANSÃO</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Hanken+Grotesk:wght@400;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        body {
+            background-color: #110d0e; /* The Floor */
+            background-image: radial-gradient(#2d1a1f 1px, transparent 1px);
+            background-size: 40px 40px;
+            color: #fcdae0;
+        }
+        .noise-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            background: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3%3Ffilter id='noiseFilter'%3F%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            opacity: 0.05;
+            z-index: 999;
+        }
+        .cut-corner {
+            clip-path: polygon(0 0, calc(100% - 20px) 0, 100% 20px, 100% 100%, 0 100%);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error-container": "#93000a",
+                        "on-surface": "#fcdae0",
+                        "surface-container-low": "#29161b",
+                        "tertiary-fixed-dim": "#64df73",
+                        "surface-dim": "#1f0e12",
+                        "surface-container-lowest": "#1a090d",
+                        "on-secondary": "#66002b",
+                        "inverse-surface": "#fcdae0",
+                        "tertiary-container": "#22a642",
+                        "secondary-container": "#8f033f",
+                        "on-secondary-container": "#ff96af",
+                        "secondary-fixed-dim": "#ffb1c2",
+                        "primary": "#ffb1c2",
+                        "on-secondary-fixed": "#3f0018",
+                        "on-secondary-fixed-variant": "#8f033f",
+                        "background": "#1f0e12",
+                        "on-error-container": "#ffdad6",
+                        "on-tertiary": "#00390f",
+                        "error": "#ffb4ab",
+                        "on-primary-fixed": "#3f0018",
+                        "outline-variant": "#5c3f45",
+                        "primary-container": "#ff4c87",
+                        "on-background": "#fcdae0",
+                        "surface-container-high": "#392429",
+                        "secondary": "#ffb1c2",
+                        "on-primary": "#66002b",
+                        "inverse-on-surface": "#402b2f",
+                        "secondary-fixed": "#ffd9df",
+                        "surface-bright": "#493338",
+                        "on-primary-fixed-variant": "#8f003f",
+                        "inverse-primary": "#bb0055",
+                        "surface-tint": "#ffb1c2",
+                        "primary-fixed": "#ffd9df",
+                        "outline": "#ac878e",
+                        "on-error": "#690005",
+                        "on-primary-container": "#590025",
+                        "surface-container": "#2d1a1f",
+                        "surface": "#1f0e12",
+                        "on-tertiary-fixed": "#002106",
+                        "on-tertiary-container": "#00320c",
+                        "tertiary": "#64df73",
+                        "tertiary-fixed": "#81fc8c",
+                        "on-surface-variant": "#e5bcc4",
+                        "primary-fixed-dim": "#ffb1c2",
+                        "surface-container-highest": "#442f33",
+                        "surface-variant": "#442f33",
+                        "on-tertiary-fixed-variant": "#00531a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xxl": "80px",
+                        "xs": "4px",
+                        "xl": "40px",
+                        "unit": "4px",
+                        "sm": "8px",
+                        "gutter": "20px",
+                        "lg": "24px",
+                        "md": "16px",
+                        "margin": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Anton"],
+                        "display-xl": ["Anton"],
+                        "body-md": ["Hanken Grotesk"],
+                        "label-mono": ["Space Mono"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "headline-md": ["Anton"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["48px", {"lineHeight": "110%", "letterSpacing": "0.04em", "fontWeight": "400"}],
+                        "display-xl": ["80px", {"lineHeight": "100%", "letterSpacing": "0.02em", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "160%", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                        "label-mono": ["12px", {"lineHeight": "100%", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "160%", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                        "headline-md": ["32px", {"lineHeight": "110%", "letterSpacing": "0.04em", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md selection:bg-primary selection:text-on-primary">
+<div class="noise-overlay"></div>
+<!-- TopAppBar -->
+<header class="bg-background dark:bg-background fixed top-0 w-full z-50 border-b 1px border-outline-variant/30">
+<div class="flex justify-between items-center px-margin h-20 max-w-7xl mx-auto">
+<button class="text-primary dark:text-primary hover:bg-primary-container/10 transition-colors duration-200 scale-95 active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<h1 class="text-headline-lg font-headline-lg uppercase tracking-tighter text-primary dark:text-primary">GORO DA MANSÃO</h1>
+<button class="text-primary dark:text-primary hover:bg-primary-container/10 transition-colors duration-200 scale-95 active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+</button>
+</div>
+</header>
+<main class="pt-32 pb-xxl px-margin max-w-4xl mx-auto">
+<!-- Hero Section -->
+<section class="mb-xl text-center">
+<span class="font-label-mono text-label-mono text-tertiary tracking-widest uppercase mb-sm block">Security &amp; Compliance</span>
+<h2 class="font-display-xl text-display-xl uppercase mb-md">LEGAL PROTOCOLS</h2>
+<div class="flex items-center justify-center gap-md">
+<div class="h-[2px] w-12 bg-outline-variant"></div>
+<p class="font-label-mono text-label-mono text-outline uppercase">Last Updated: OCT 24, 2024</p>
+<div class="h-[2px] w-12 bg-outline-variant"></div>
+</div>
+</section>
+<!-- Toggle Tabs -->
+<div class="flex flex-col md:flex-row gap-xs bg-surface-container-low p-xs rounded-lg mb-xl border border-outline-variant/30">
+<button class="flex-1 py-md font-headline-md text-headline-md text-center bg-primary text-on-primary rounded-lg transition-all duration-300">
+                TERMS OF SERVICE
+            </button>
+<button class="flex-1 py-md font-headline-md text-headline-md text-center text-outline-variant hover:text-on-surface transition-all duration-300">
+                PRIVACY POLICY
+            </button>
+</div>
+<!-- Content Shell -->
+<div class="space-y-xl">
+<!-- Section 01 -->
+<article class="bg-surface-container-low border border-outline-variant/20 p-xl cut-corner relative">
+<div class="absolute top-0 left-0 bg-tertiary text-on-tertiary px-md py-xs font-label-mono text-label-mono">
+                    01
+                </div>
+<h3 class="font-headline-md text-headline-md text-primary mb-md mt-sm uppercase">Elite Membership &amp; Age Restriction</h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-md">
+                    Access to GORO DA MANSÃO digital platforms and physical supplement distribution is strictly reserved for individuals aged <span class="text-tertiary font-bold">18 years or older</span>. By proceeding, you certify that you meet this requirement. Performance-enhancing products and protocols are intended for mature users committed to high-intensity training schedules.
+                </p>
+<ul class="space-y-sm">
+<li class="flex items-start gap-md">
+<span class="material-symbols-outlined text-tertiary text-[18px] mt-1" data-icon="check_circle">check_circle</span>
+<span class="text-body-md">Identity verification may be required for VIP stash access.</span>
+</li>
+<li class="flex items-start gap-md">
+<span class="material-symbols-outlined text-tertiary text-[18px] mt-1" data-icon="check_circle">check_circle</span>
+<span class="text-body-md">Account sharing across multiple users is strictly prohibited.</span>
+</li>
+</ul>
+</article>
+<!-- Section 02 -->
+<article class="bg-surface-container-low border border-outline-variant/20 p-xl cut-corner relative">
+<div class="absolute top-0 left-0 bg-tertiary text-on-tertiary px-md py-xs font-label-mono text-label-mono">
+                    02
+                </div>
+<h3 class="font-headline-md text-headline-md text-primary mb-md mt-sm uppercase">Performance Claims Disclaimer</h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-md">
+                    The "Elite Performance" branding and product descriptions represent our commitment to the highest quality ingredients. However, <span class="italic">individual results vary</span>. Supplements are not a substitute for a balanced diet and rigorous exercise.
+                </p>
+<div class="p-md bg-background border-l-4 border-primary">
+<p class="font-label-mono text-label-mono text-on-surface">WARNING: Consult with a medical professional before beginning any high-intensity supplement regimen or RADAR-listed workout program.</p>
+</div>
+</article>
+<!-- Section 03 -->
+<article class="bg-surface-container-low border border-outline-variant/20 p-xl cut-corner relative">
+<div class="absolute top-0 left-0 bg-tertiary text-on-tertiary px-md py-xs font-label-mono text-label-mono">
+                    03
+                </div>
+<h3 class="font-headline-md text-headline-md text-primary mb-md mt-sm uppercase">Membership Data Handling</h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-md">
+                    Your data is stored in the VAULT. We collect performance metrics, purchase history, and biometrics only to enhance your personalized GORO experience. We do not sell your data to third-party marketing entities.
+                </p>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+<div class="flex items-center gap-sm p-md border border-outline-variant/30 bg-surface-container-highest">
+<span class="material-symbols-outlined text-primary" data-icon="lock_open">lock_open</span>
+<span class="font-label-mono text-label-mono uppercase">Encryption: AES-256</span>
+</div>
+<div class="flex items-center gap-sm p-md border border-outline-variant/30 bg-surface-container-highest">
+<span class="material-symbols-outlined text-primary" data-icon="shield">shield</span>
+<span class="font-label-mono text-label-mono uppercase">Privacy: Zero-Share Policy</span>
+</div>
+</div>
+</article>
+<!-- Section 04 -->
+<article class="bg-surface-container-low border border-outline-variant/20 p-xl cut-corner relative">
+<div class="absolute top-0 left-0 bg-tertiary text-on-tertiary px-md py-xs font-label-mono text-label-mono">
+                    04
+                </div>
+<h3 class="font-headline-md text-headline-md text-primary mb-md mt-sm uppercase">Refunds &amp; Stash Integrity</h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                    Due to the consumable nature of our supplements, all sales are final once the security seal is breached. For digital programs in the RADAR or VAULT sections, refunds are eligible only within 24 hours of purchase if the content has not been downloaded.
+                </p>
+</article>
+</div>
+<!-- Call to Action -->
+<section class="mt-xxl border-t-2 border-outline-variant/50 pt-xl">
+<div class="flex flex-col items-center text-center">
+<h4 class="font-headline-md text-headline-md uppercase mb-md">Questions regarding the protocol?</h4>
+<button class="w-full max-w-md bg-primary text-on-primary font-headline-lg text-headline-lg py-md px-xl uppercase transition-transform active:scale-95 duration-150">
+                    CONTACT COMMAND CENTER
+                </button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-dim dark:bg-surface-dim w-full flex flex-col items-center gap-md py-xl px-margin border-t border-outline-variant/20 mb-20 md:mb-0">
+<h5 class="text-primary font-headline-md uppercase">GORO DA MANSÃO</h5>
+<div class="flex gap-lg">
+<a class="font-label-mono text-label-mono text-tertiary underline uppercase hover:text-tertiary-fixed-dim transition-colors opacity-80 hover:opacity-100" href="#">PRIVACY</a>
+<a class="font-label-mono text-label-mono text-outline uppercase hover:text-tertiary-fixed-dim transition-colors opacity-80 hover:opacity-100" href="terms.html">TERMS</a>
+<a class="font-label-mono text-label-mono text-outline uppercase hover:text-tertiary-fixed-dim transition-colors opacity-80 hover:opacity-100" href="#">UNSUBSCRIBE</a>
+</div>
+<p class="font-label-mono text-label-mono text-outline text-center">© 2024 GORO DA MANSÃO | ELITE PERFORMANCE</p>
+</footer>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 py-3 pb-6 bg-surface-container-lowest dark:bg-surface-container-lowest border-t 2px border-outline-variant/50 z-50 md:hidden">
+<a class="flex flex-col items-center justify-center text-outline p-2 hover:text-primary-fixed transition-all active:scale-95 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="fitness_center">fitness_center</span>
+<span class="font-label-mono text-label-mono uppercase mt-1">ELITE</span>
+</a>
+<a class="flex flex-col items-center justify-center text-outline p-2 hover:text-primary-fixed transition-all active:scale-95 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="inventory_2">inventory_2</span>
+<span class="font-label-mono text-label-mono uppercase mt-1">STASH</span>
+</a>
+<a class="flex flex-col items-center justify-center text-outline p-2 hover:text-primary-fixed transition-all active:scale-95 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="explore">explore</span>
+<span class="font-label-mono text-label-mono uppercase mt-1">RADAR</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary text-on-primary rounded-xl p-2 scale-110 active:scale-95 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="lock" style="font-variation-settings: 'FILL' 1;">lock</span>
+<span class="font-label-mono text-label-mono uppercase mt-1">VAULT</span>
+</a>
+</nav>
+</body></html>
