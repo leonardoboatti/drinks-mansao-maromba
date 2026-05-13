@@ -16,12 +16,12 @@ export const Story: React.FC = () => {
           <div className="absolute inset-0 bg-gradient-to-t from-black via-transparent to-black/50"></div>
         </div>
         <div className="relative z-10 text-center px-6 max-w-5xl mt-[80px]">
-          <span className="font-sans text-xs font-bold text-toxic-green uppercase tracking-[0.3em] block mb-4">THE VISIONARY JOURNEY</span>
+          <span className="font-sans text-xs font-bold text-toxic-green uppercase tracking-[0.3em] block mb-4">A JORNADA VISIONÁRIA</span>
           <h1 className="font-display text-7xl uppercase leading-none mb-10 shadow-neon-green text-white">
-            FOR THE <span className="text-toxic-green">ELITE</span> ONLY.
+            APENAS PARA A <span className="text-toxic-green">ELITE</span>.
           </h1>
           <p className="font-sans text-lg max-w-2xl mx-auto text-gray-400">
-            Born in the sweat-soaked concrete of Mansão Maromba, Goro is the bridge between peak physical performance and the uncompromising prestige of the night.
+            Nascido no concreto banhado a suor da Mansão Maromba, o Goro é a ponte entre o auge da performance física e o prestígio inegável da noite.
           </p>
         </div>
       </section>
@@ -30,17 +30,17 @@ export const Story: React.FC = () => {
       <section className="py-20 px-6 max-w-7xl mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-10 items-center">
           <div className="md:col-span-7 space-y-8">
-            <h2 className="font-display text-5xl text-white uppercase italic border-l-4 border-toxic-green pl-6">TOGURO'S VISION</h2>
+            <h2 className="font-display text-5xl text-white uppercase italic border-l-4 border-toxic-green pl-6">A VISÃO DO TOGURO</h2>
             <div className="font-sans text-lg text-gray-400 space-y-4">
               <p>
-                "I didn't build a mansion; I built a legacy. Goro da Mansão isn't just another energy supplement or a lifestyle beverage. It is the liquid manifestation of a promise: to never settle for average."
+                "Eu não construí uma mansão; eu construí um legado. O Goro da Mansão não é apenas mais um suplemento energético ou bebida de estilo de vida. É a manifestação líquida de uma promessa: nunca se contentar com a média."
               </p>
               <p>
-                From the first rep at dawn to the final toast at the VIP lounge, Toguro envisioned a brand that understands the duality of the high-performance individual. You work harder than everyone else; you deserve to party better than them too.
+                Da primeira repetição ao amanhecer até o último brinde no camarote VIP, Toguro idealizou uma marca que compreende a dualidade do indivíduo de alta performance. Você treina mais pesado que todos; você merece celebrar melhor que eles também.
               </p>
             </div>
             <Link to="/contato" className="inline-block bg-toxic-green text-black font-display text-3xl py-4 px-10 uppercase hover:brightness-110 active:scale-95 transition-all">
-              JOIN THE MOVEMENT
+              FAÇA PARTE DO MOVIMENTO
             </Link>
           </div>
           <div className="md:col-span-5 relative">
@@ -58,7 +58,7 @@ export const Story: React.FC = () => {
       <section className="bg-[#111] py-20">
         <div className="px-6 max-w-7xl mx-auto">
           <div className="text-center mb-10">
-            <h2 className="font-display text-5xl text-white uppercase mb-4">BRAND VALUES</h2>
+            <h2 className="font-display text-5xl text-white uppercase mb-4">VALORES DA MARCA</h2>
             <div className="h-1 w-24 bg-toxic-green mx-auto"></div>
           </div>
           
@@ -68,23 +68,23 @@ export const Story: React.FC = () => {
                 <Dumbbell className="text-toxic-green group-hover:text-black" size={32} />
               </div>
               <h3 className="font-display text-3xl text-white uppercase italic">PERFORMANCE</h3>
-              <p className="font-sans text-base text-gray-400">Zero compromise on potency. Engineered for those who push their limits until the iron breaks.</p>
+              <p className="font-sans text-base text-gray-400">Nenhuma concessão em potência. Desenvolvido para quem supera seus limites até quebrar o ferro.</p>
             </div>
             
             <div className="bg-black border border-gray-800 p-10 flex flex-col items-center text-center space-y-6 hover:border-electric-magenta transition-colors duration-500 group">
               <div className="w-16 h-16 rounded-full border-2 border-electric-magenta flex items-center justify-center group-hover:bg-electric-magenta transition-all duration-300">
                 <PartyPopper className="text-electric-magenta group-hover:text-white" size={32} />
               </div>
-              <h3 className="font-display text-3xl text-white uppercase italic">NIGHTLIFE</h3>
-              <p className="font-sans text-base text-gray-400">Command the room. From velvet ropes to neon lights, we own the prestige of the nocturnal elite.</p>
+              <h3 className="font-display text-3xl text-white uppercase italic">VIDA NOTURNA</h3>
+              <p className="font-sans text-base text-gray-400">Domine o ambiente. Das áreas VIPs às luzes de neon, nós detemos o prestígio da elite noturna.</p>
             </div>
             
             <div className="bg-black border border-gray-800 p-10 flex flex-col items-center text-center space-y-6 hover:border-blue-500 transition-colors duration-500 group">
               <div className="w-16 h-16 rounded-full border-2 border-blue-500 flex items-center justify-center group-hover:bg-blue-500 transition-all duration-300">
                 <ShieldCheck className="text-blue-500 group-hover:text-white" size={32} />
               </div>
-              <h3 className="font-display text-3xl text-white uppercase italic">RESPONSIBILITY</h3>
-              <p className="font-sans text-base text-gray-400">Elite status requires elite standards. We lead by example, promoting strength with discipline.</p>
+              <h3 className="font-display text-3xl text-white uppercase italic">RESPONSABILIDADE</h3>
+              <p className="font-sans text-base text-gray-400">O status de elite exige padrões de elite. Lideramos pelo exemplo, promovendo força com disciplina.</p>
             </div>
           </div>
         </div>
@@ -94,13 +94,13 @@ export const Story: React.FC = () => {
       <section className="py-20 px-6 text-center">
         <div className="max-w-4xl mx-auto bg-black border-2 border-toxic-green p-10 relative overflow-hidden">
           <div className="absolute top-0 right-0 w-32 h-32 bg-toxic-green/10 rotate-45 translate-x-16 -translate-y-16"></div>
-          <h2 className="font-display text-5xl md:text-6xl text-white uppercase mb-6">READY TO <span className="text-toxic-green">ASCEND</span>?</h2>
+          <h2 className="font-display text-5xl md:text-6xl text-white uppercase mb-6">PRONTO PARA <span className="text-toxic-green">ASCENDER</span>?</h2>
           <p className="font-sans text-lg text-gray-400 mb-10 max-w-2xl mx-auto">
-            Experience the ultimate synthesis of energy, performance, and luxury. Enter the world of Goro da Mansão.
+            Experimente a síntese definitiva de energia, performance e luxo. Entre no mundo do Goro da Mansão.
           </p>
           <div className="flex flex-col md:flex-row gap-4 justify-center">
-            <Link to="/colecao" className="bg-toxic-green text-black font-display text-3xl py-4 px-10 uppercase active:scale-95 transition-all hover:brightness-110">SHOP NOW</Link>
-            <Link to="/vip" className="border-2 border-toxic-green text-toxic-green font-display text-3xl py-4 px-10 uppercase hover:bg-toxic-green hover:text-black transition-all">VIP LOUNGE</Link>
+            <Link to="/colecao" className="bg-toxic-green text-black font-display text-3xl py-4 px-10 uppercase active:scale-95 transition-all hover:brightness-110">COMPRAR AGORA</Link>
+            <Link to="/vip" className="border-2 border-toxic-green text-toxic-green font-display text-3xl py-4 px-10 uppercase hover:bg-toxic-green hover:text-black transition-all">ÁREA VIP</Link>
           </div>
         </div>
       </section>

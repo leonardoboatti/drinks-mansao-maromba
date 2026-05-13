@@ -19,21 +19,21 @@ export const Contact: React.FC = () => {
           <div className="absolute -inset-4 bg-toxic-green/10 blur-3xl rounded-full"></div>
           <div className="relative z-10 space-y-6">
             <h1 className="font-display text-7xl text-electric-magenta leading-none uppercase">
-              FORGE<br/>YOUR<br/><span className="text-toxic-green">LEGACY</span>
+              FORJE<br/>SEU<br/><span className="text-toxic-green">LEGADO</span>
             </h1>
             <p className="font-sans text-lg text-gray-400 max-w-md">
-              Join the elite squad. Gain access to the stash, the radar, and the vault. This isn't just fitness—it's high-performance prestige.
+              Junte-se ao esquadrão de elite. Tenha acesso ao estoque, ao radar e ao cofre. Isso não é apenas fitness — é prestígio de alta performance.
             </p>
             
             <div className="pt-6 flex gap-6">
               <div className="flex flex-col">
                 <span className="font-display text-4xl text-toxic-green">15K+</span>
-                <span className="font-sans text-xs font-bold text-gray-500 uppercase">MEMBERS</span>
+                <span className="font-sans text-xs font-bold text-gray-500 uppercase">MEMBROS</span>
               </div>
               <div className="w-px h-12 bg-gray-800"></div>
               <div className="flex flex-col">
                 <span className="font-display text-4xl text-toxic-green">001</span>
-                <span className="font-sans text-xs font-bold text-gray-500 uppercase">PRIORITY</span>
+                <span className="font-sans text-xs font-bold text-gray-500 uppercase">PRIORIDADE</span>
               </div>
             </div>
           </div>
@@ -45,16 +45,16 @@ export const Contact: React.FC = () => {
             <div className="absolute top-0 left-0 w-2 h-full bg-toxic-green"></div>
             
             <div className="mb-10">
-              <h2 className="font-display text-4xl text-white uppercase tracking-tight">JOIN THE SQUAD</h2>
+              <h2 className="font-display text-4xl text-white uppercase tracking-tight">ENTRE PARA O ESQUADRÃO</h2>
               <div className="flex items-center gap-2 mt-2">
                 <span className="h-[2px] w-8 bg-toxic-green"></span>
-                <span className="font-sans text-[10px] font-bold text-toxic-green uppercase tracking-widest">PHASE 01: ONBOARDING</span>
+                <span className="font-sans text-[10px] font-bold text-toxic-green uppercase tracking-widest">FASE 01: INTEGRAÇÃO</span>
               </div>
             </div>
 
             <form className="space-y-6" onSubmit={(e) => e.preventDefault()}>
               <div className="space-y-2 group">
-                <label className="font-sans text-xs font-bold text-gray-500 group-focus-within:text-toxic-green transition-colors uppercase tracking-widest">FULL NAME</label>
+                <label className="font-sans text-xs font-bold text-gray-500 group-focus-within:text-toxic-green transition-colors uppercase tracking-widest">NOME COMPLETO</label>
                 <input 
                   className="w-full bg-transparent border-0 border-b-2 border-gray-800 py-3 px-0 font-display text-2xl text-white placeholder:text-gray-700 focus:outline-none focus:border-toxic-green focus:ring-0 transition-all" 
                   placeholder="EX: VICTOR BRUNO" 
@@ -63,7 +63,7 @@ export const Contact: React.FC = () => {
               </div>
               
               <div className="space-y-2 group">
-                <label className="font-sans text-xs font-bold text-gray-500 group-focus-within:text-toxic-green transition-colors uppercase tracking-widest">EMAIL</label>
+                <label className="font-sans text-xs font-bold text-gray-500 group-focus-within:text-toxic-green transition-colors uppercase tracking-widest">E-MAIL</label>
                 <input 
                   className="w-full bg-transparent border-0 border-b-2 border-gray-800 py-3 px-0 font-display text-2xl text-white placeholder:text-gray-700 focus:outline-none focus:border-toxic-green focus:ring-0 transition-all" 
                   placeholder="SQUAD@GOROMANSAO.COM" 
@@ -73,7 +73,7 @@ export const Contact: React.FC = () => {
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div className="space-y-2 group">
-                  <label className="font-sans text-xs font-bold text-gray-500 group-focus-within:text-toxic-green transition-colors uppercase tracking-widest">PASSWORD</label>
+                  <label className="font-sans text-xs font-bold text-gray-500 group-focus-within:text-toxic-green transition-colors uppercase tracking-widest">SENHA</label>
                   <input 
                     className="w-full bg-transparent border-0 border-b-2 border-gray-800 py-3 px-0 font-display text-2xl text-white placeholder:text-gray-700 focus:outline-none focus:border-toxic-green focus:ring-0 transition-all" 
                     placeholder="••••••••" 
@@ -81,7 +81,7 @@ export const Contact: React.FC = () => {
                   />
                 </div>
                 <div className="space-y-2 group">
-                  <label className="font-sans text-xs font-bold text-gray-500 group-focus-within:text-toxic-green transition-colors uppercase tracking-widest">CONFIRM</label>
+                  <label className="font-sans text-xs font-bold text-gray-500 group-focus-within:text-toxic-green transition-colors uppercase tracking-widest">CONFIRMAR SENHA</label>
                   <input 
                     className="w-full bg-transparent border-0 border-b-2 border-gray-800 py-3 px-0 font-display text-2xl text-white placeholder:text-gray-700 focus:outline-none focus:border-toxic-green focus:ring-0 transition-all" 
                     placeholder="••••••••" 
@@ -99,7 +99,7 @@ export const Contact: React.FC = () => {
                   />
                 </div>
                 <label className="font-sans text-xs font-bold text-gray-400 cursor-pointer hover:text-white transition-colors" htmlFor="terms">
-                  I ACCEPT THE <span className="text-toxic-green underline">ELITE TERMS</span>
+                  ACEITO OS <span className="text-toxic-green underline">TERMOS DE ELITE</span>
                 </label>
               </div>
 
@@ -107,15 +107,15 @@ export const Contact: React.FC = () => {
                 className="w-full bg-toxic-green text-black font-display text-3xl py-4 hover:brightness-110 active:scale-[0.98] transition-all uppercase mt-10 shadow-neon-green" 
                 type="submit"
               >
-                REGISTER
+                CADASTRAR
               </button>
             </form>
 
             <div className="mt-10 flex flex-col items-center gap-4">
               <div className="w-full h-px bg-gray-800"></div>
               <p className="font-sans text-xs font-bold text-gray-500 uppercase tracking-widest">
-                ALREADY ACTIVATED? 
-                <Link to="/login" className="text-toxic-green hover:underline ml-2">SIGN IN</Link>
+                JÁ TEM CONTA? 
+                <Link to="/login" className="text-toxic-green hover:underline ml-2">ENTRAR</Link>
               </p>
             </div>
           </div>
@@ -127,7 +127,7 @@ export const Contact: React.FC = () => {
               <div className="w-3 h-3 bg-toxic-green/20"></div>
               <div className="w-3 h-3 bg-toxic-green/10"></div>
             </div>
-            <span className="font-sans text-[10px] font-bold text-gray-600 uppercase">ENCRYPTED_CONNECTION_SECURED</span>
+            <span className="font-sans text-[10px] font-bold text-gray-600 uppercase">CONEXÃO_CRIPTOGRAFADA_SEGURA</span>
           </div>
         </div>
       </div>

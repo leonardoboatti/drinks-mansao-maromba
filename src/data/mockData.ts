@@ -1,15 +1,15 @@
 export const navigationLinks = [
-  { label: 'SHOP', path: '/colecao' },
-  { label: 'STORY', path: '/sobre' },
-  { label: 'MIXOLOGY', path: '/mixology' },
+  { label: 'COLEÇÃO', path: '/colecao' },
+  { label: 'SOBRE', path: '/sobre' },
+  { label: 'MIXOLOGIA', path: '/mixology' },
   { label: 'VIP', path: '/vip' },
 ];
 
 export const legalLinks = [
   { label: 'FAQ', path: '/faq' },
-  { label: 'TERMS', path: '/terms' },
-  { label: 'SHIPPING', path: '/shipping' },
-  { label: 'CONTACT', path: '/contato' },
+  { label: 'TERMOS', path: '/terms' },
+  { label: 'FRETE', path: '/shipping' },
+  { label: 'CONTATO', path: '/contato' },
 ];
 
 export const featuredProducts = [
@@ -17,22 +17,22 @@ export const featuredProducts = [
     id: 'goro-gold-edition',
     name: 'GORO GOLD EDITION',
     price: 49,
-    description: 'Gin Triple Distilled & Yuzu.',
-    badge: 'BEST SELLER',
+    description: 'Gin Triplamente Destilado & Yuzu.',
+    badge: 'MAIS VENDIDO',
     image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuBP8rZeimy7ahQhdVEfn2VdmbzTAXaqMnEivdsJl_axeBFFri_eAddqOmtLhfIg2r6o0DKM33KWsGxUrwrvpOb9W1iZJCnjzCgDpWwqzkTux8_wAxKYagYEgYxgu_rCjpmPz7iwxyNxEaz3qJu1FiyTrQ-7pbJtmOMrnvmcIW1VqSirmgA_MSn_0ZqPrbMAm51PGlPdFaXrqNFyRqTfgh8Ts_dWv5sgDFjFS28aPzTsfdBHMGUN8kQy8pB8ftfI7qgIpAy1tpNqbHI'
   },
   {
     id: 'night-ops-dark',
     name: 'NIGHT OPS DARK',
     price: 38,
-    description: 'Vodka Premium & Black Cherry.',
+    description: 'Vodka Premium & Cereja Negra.',
     image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuBIl9sb5pEjqDM0xa-TPekHjVhC6wRqKrwwGkHHSy9ydbnIS0dW7ckxy98kxCSGhoXDC66HCLH313DvIegmARXQLzDy3Zmpr6PKibqrF4qNu8aKKkYKyiBSCco7TyEQAB2BqkToWM3EN2OJzfQegXhLkLURnAmUutk1JWQzmo51VzS1-cdZabVglR2qosNEbFmACTvgN-NMdF3cSJHkuudAeTkcHjzi8SrFbUpi07BS5MrR_Q5ak5CFQgAl8gMOp6F2HObE7e6oxMU'
   },
   {
     id: 'carbon-fizz',
     name: 'CARBON FIZZ',
     price: 42,
-    description: 'Tequila Blanco & Cold Pressed Lime.',
+    description: 'Tequila Blanco & Limão Prensado a Frio.',
     image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuBf0J4x0veItstNizi1Ona4MVOT1uE5R18A6QQmup3E_P_qNTSBzWWQm4_MskCDbnQKAhmzLNj9412W7Nm84SZWlBLvlfg6UhSnbOEp-qGZ-RtLFgntzsjhQiqOmhql55-_qzrZkplIPB65rkhdysXGXn6-YNi1SEtb9uy0NzaCw5Qkf0p2vMBs-lGwFx3mDp3_-cIc3oRDtlwXVIOlTEJIWS37fJn31bTGfZebfNzIafxO7TbhQVgS-Mc5MItvtABAYUgCYX__ALE'
   },
   {

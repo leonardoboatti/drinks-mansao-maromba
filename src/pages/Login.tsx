@@ -23,7 +23,7 @@ export const Login: React.FC = () => {
           {/* Branding Header */}
 
           <div className="mb-10 text-center">
-            <h2 className="text-display font-display text-5xl uppercase text-white mb-2 leading-none">ELITE ACCESS</h2>
+            <h2 className="text-display font-display text-5xl uppercase text-white mb-2 leading-none">ACESSO ELITE</h2>
             <div className="h-1 w-12 bg-electric-magenta mx-auto"></div>
           </div>
           
@@ -32,7 +32,7 @@ export const Login: React.FC = () => {
             
             {/* Email Field */}
             <div className="group">
-              <label className="block text-sans font-sans text-xs font-bold text-gray-500 mb-2 tracking-widest uppercase">EMAIL</label>
+              <label className="block text-sans font-sans text-xs font-bold text-gray-500 mb-2 tracking-widest uppercase">E-MAIL</label>
               <div className="relative">
                 <input 
                   className="w-full bg-black/50 border-b-2 border-gray-800 focus:border-electric-magenta text-white p-4 outline-none transition-all placeholder:text-gray-700 font-sans" 
@@ -45,7 +45,7 @@ export const Login: React.FC = () => {
             
             {/* Password Field */}
             <div className="group">
-              <label className="block text-sans font-sans text-xs font-bold text-gray-500 mb-2 tracking-widest uppercase">PASSWORD</label>
+              <label className="block text-sans font-sans text-xs font-bold text-gray-500 mb-2 tracking-widest uppercase">SENHA</label>
               <div className="relative">
                 <input 
                   className="w-full bg-black/50 border-b-2 border-gray-800 focus:border-electric-magenta text-white p-4 outline-none transition-all placeholder:text-gray-700 font-sans" 
@@ -62,13 +62,13 @@ export const Login: React.FC = () => {
                 className="w-full bg-toxic-green hover:brightness-110 text-black font-display text-2xl py-4 uppercase transition-all duration-200 transform active:scale-95 shadow-neon-green" 
                 type="submit"
               >
-                SIGN IN
+                ENTRAR
               </button>
             </div>
             
             {/* Secondary Options */}
             <div className="flex justify-between items-center mt-4">
-              <a className="text-sans font-sans text-xs font-bold text-gray-500 hover:text-electric-magenta transition-colors uppercase" href="#">FORGOT KEY?</a>
+              <a className="text-sans font-sans text-xs font-bold text-gray-500 hover:text-electric-magenta transition-colors uppercase" href="#">ESQUECEU A SENHA?</a>
               <div className="flex items-center gap-2">
                 <span className="w-2 h-2 rounded-full bg-toxic-green shadow-neon-green"></span>
                 <span className="text-sans font-sans text-[10px] font-bold text-toxic-green uppercase">Status: Online</span>
@@ -79,13 +79,13 @@ export const Login: React.FC = () => {
         
         {/* Bottom Navigation Link */}
         <div className="mt-10 text-center flex flex-col gap-4">
-          <p className="text-sans font-sans text-xs font-bold text-gray-500 uppercase tracking-widest">NOT YET ELITE?</p>
+          <p className="text-sans font-sans text-xs font-bold text-gray-500 uppercase tracking-widest">AINDA NÃO É ELITE?</p>
           <Link to="/contato" className="group inline-flex items-center justify-center gap-2">
-            <span className="text-display font-display text-2xl text-white group-hover:text-electric-magenta transition-colors uppercase">JOIN THE SQUAD</span>
+            <span className="text-display font-display text-2xl text-white group-hover:text-electric-magenta transition-colors uppercase">ENTRAR PARA O ESQUADRÃO</span>
             <ArrowRight className="text-electric-magenta group-hover:translate-x-2 transition-transform" size={24} />
           </Link>
           <div className="mt-4">
-            <Link to="/contato" className="text-sans font-sans text-xs font-bold text-gray-600 border-b border-gray-800 hover:text-gray-400 transition-colors uppercase">CREATE ACCOUNT</Link>
+            <Link to="/contato" className="text-sans font-sans text-xs font-bold text-gray-600 border-b border-gray-800 hover:text-gray-400 transition-colors uppercase">CRIAR CONTA</Link>
           </div>
         </div>
       </div>

@@ -26,12 +26,12 @@ export const Footer: React.FC = () => {
         </div>
         
         <div>
-          <h4 className="font-sans text-xs font-bold text-electric-magenta uppercase mb-4">NAVIGATE</h4>
+          <h4 className="font-sans text-xs font-bold text-electric-magenta uppercase mb-4">NAVEGAÇÃO</h4>
           <ul className="space-y-2">
-            <li><Link className="font-sans text-base text-gray-400 hover:text-electric-magenta transition-colors uppercase" to="/colecao">SHOP</Link></li>
-            <li><Link className="font-sans text-base text-gray-400 hover:text-electric-magenta transition-colors uppercase" to="/sobre">STORY</Link></li>
-            <li><Link className="font-sans text-base text-gray-400 hover:text-electric-magenta transition-colors uppercase" to="/mixology">MIXOLOGY</Link></li>
-            <li><Link className="font-sans text-base text-gray-400 hover:text-electric-magenta transition-colors uppercase" to="/vip">VIP LOUNGE</Link></li>
+            <li><Link className="font-sans text-base text-gray-400 hover:text-electric-magenta transition-colors uppercase" to="/colecao">COLEÇÃO</Link></li>
+            <li><Link className="font-sans text-base text-gray-400 hover:text-electric-magenta transition-colors uppercase" to="/sobre">SOBRE</Link></li>
+            <li><Link className="font-sans text-base text-gray-400 hover:text-electric-magenta transition-colors uppercase" to="/mixology">MIXOLOGIA</Link></li>
+            <li><Link className="font-sans text-base text-gray-400 hover:text-electric-magenta transition-colors uppercase" to="/vip">ÁREA VIP</Link></li>
           </ul>
         </div>
         
@@ -39,15 +39,15 @@ export const Footer: React.FC = () => {
           <h4 className="font-sans text-xs font-bold text-electric-magenta uppercase mb-4">LEGAL</h4>
           <ul className="space-y-2">
             <li><Link className="font-sans text-base text-gray-400 hover:text-electric-magenta transition-colors uppercase" to="/faq">FAQ</Link></li>
-            <li><Link className="font-sans text-base text-gray-400 hover:text-electric-magenta transition-colors uppercase" to="/terms">TERMS</Link></li>
-            <li><Link className="font-sans text-base text-gray-400 hover:text-electric-magenta transition-colors uppercase" to="/shipping">SHIPPING</Link></li>
-            <li><Link className="font-sans text-base text-gray-400 hover:text-electric-magenta transition-colors uppercase" to="/contato">CONTACT</Link></li>
+            <li><Link className="font-sans text-base text-gray-400 hover:text-electric-magenta transition-colors uppercase" to="/terms">TERMOS</Link></li>
+            <li><Link className="font-sans text-base text-gray-400 hover:text-electric-magenta transition-colors uppercase" to="/shipping">FRETE</Link></li>
+            <li><Link className="font-sans text-base text-gray-400 hover:text-electric-magenta transition-colors uppercase" to="/contato">CONTATO</Link></li>
           </ul>
         </div>
       </div>
       
       <div className="max-w-7xl mx-auto px-6 py-4 border-t border-gray-800 flex flex-col md:flex-row justify-between items-center gap-4">
-        <span className="font-sans text-xs font-bold text-gray-400">© 2024 GORO DA MANSÃO. FOR THE ELITE ONLY.</span>
+        <span className="font-sans text-xs font-bold text-gray-400">© 2024 GORO DA MANSÃO. APENAS PARA A ELITE.</span>
         <span className="font-sans text-[10px] font-bold text-gray-400/50">BEBA COM RESPONSABILIDADE. +18 APENAS.</span>
       </div>
     </footer>
